@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>植覺配｜找一盆適合你家的植物</title>
+<meta name="description" content="植物讓家，變得不一樣。讓慢慢陪你找第一盆。"><meta property="og:title" content="植覺配｜找一盆適合你家的植物"><meta property="og:description" content="植物讓家，變得不一樣。讓慢慢陪你找第一盆。"><meta property="og:image" content="https://fen151108-cmd.github.io/zhijuepei/og.jpg"><meta property="og:url" content="https://fen151108-cmd.github.io/zhijuepei/"><meta property="og:type" content="website">
+<link rel="icon" href="img/c8295241cfe0.webp">
+<style>
+:root{--bg:#f7f9f5;--paper:#ffffff;--green:#203f31;--green2:#315b45;--sage:#e0ebdc;--line:#d9e0d5;--ink:#383c35;--muted:#666a5c;--clay:#965f3c;--serif:"Noto Serif TC","Songti TC","PMingLiU",serif}
+*{box-sizing:border-box;margin:0}
+body{background:#eaefe7;color:var(--ink);font:17px/1.75 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);color:var(--green);line-height:1.4;text-wrap:balance}
+#app{max-width:480px;min-height:100vh;min-height:100dvh;margin:auto;background:var(--bg);padding-bottom:84px;position:relative}
+.pad{padding:26px 22px}
+.tag{font-size:14px;color:var(--clay);letter-spacing:.06em}
+.hero{height:42vh;min-height:230px;max-height:470px;background-size:cover;background-position:80% center;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
+.home h1{font-size:35px;margin:4px 0 12px}
+.cta{display:block;width:100%;min-height:58px;border-radius:16px;background:var(--green);color:#fff;font-size:19px;font-weight:600;padding:12px 18px;margin-top:22px}
+.ghost{display:block;width:100%;min-height:50px;border-radius:14px;border:1.5px solid var(--green2);color:var(--green);padding:10px;margin-top:12px}
+.link{display:inline-block;min-height:44px;color:var(--green2);text-decoration:underline;text-underline-offset:5px;padding:8px 0}
+.story{border-top:1px solid var(--line);margin-top:30px;padding-top:24px}
+.story p+p{margin-top:12px}.story blockquote{margin:0 0 14px;font:600 23px/1.6 var(--serif);color:var(--green)}
+.bar{display:flex;gap:7px;margin:4px 0 26px}.bar i{height:5px;flex:1;border-radius:5px;background:var(--line)}.bar i.on{background:var(--green2)}
+.q h2{font-size:29px;margin-bottom:6px}.q>p{color:var(--muted)}
+.opt{display:block;width:100%;text-align:left;background:var(--paper);border:1.5px solid var(--line);border-radius:18px;padding:16px 18px;margin-top:13px;min-height:72px}
+.opt b{display:block;font-size:19px;color:var(--green)}.opt span{font-size:15.5px;color:var(--muted)}.opt:active{background:var(--sage);border-color:var(--green2)}
+.photo{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.name{font-size:38px;margin:2px 0}.one{font:500 19px/1.7 var(--serif);color:var(--green2)}
+h3{font-size:22px;margin:30px 0 10px}
+.why{list-style:none;padding:0}.why li{padding:11px 0 11px 30px;border-bottom:1px solid var(--line);position:relative}.why li:before{content:"✓";position:absolute;left:4px;color:var(--green2);font-weight:700}
+.why li.warn:before{content:"!";color:var(--clay)}
+.shop{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--paper);border-radius:16px;padding:13px 16px;margin-top:10px}
+.shop b{color:var(--green)}.shop small{display:block;color:var(--muted);font-size:15px}
+.go{flex:none;min-height:46px;background:var(--green);color:#fff;border-radius:12px;padding:8px 16px}
+.alt{display:grid;grid-template-columns:1fr 1fr;gap:12px}.alt button{background:var(--paper);border-radius:16px;overflow:hidden;text-align:left}.alt img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.alt span{display:block;padding:9px 13px 12px;color:var(--green);font-weight:600}
+.note{background:var(--sage);border-radius:16px;padding:16px 18px;margin-top:18px}.warnbox{background:#fbe9df}
+.ticket{background:var(--paper);border:2px dashed var(--green2);border-radius:20px;padding:22px;text-align:center;margin:16px 0}.ticket strong{display:block;font:700 38px/1.3 var(--serif);letter-spacing:.06em;color:var(--green)}
+dl{border-top:1px solid var(--line)}dt{font-weight:700;color:var(--green);padding-top:13px}dd{margin:0;padding-bottom:13px;border-bottom:1px solid var(--line)}
+.week{display:grid;grid-template-columns:74px 1fr;gap:4px 12px;margin-top:8px}.week b{color:var(--clay)}
+.seg{display:flex;gap:8px;margin:18px 0 8px}.seg button{flex:1;min-height:46px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper)}.seg .on{background:var(--green);color:#fff;border-color:var(--green)}
+.row{display:flex;align-items:center;gap:13px;padding:10px 0;border-bottom:1px solid var(--line)}.row img{width:52px;height:52px;border-radius:12px;object-fit:cover}.row span{flex:1;font-size:18px}
+.tog{flex:none;width:92px;min-height:48px;border-radius:24px;border:1.5px solid #b8ad99;background:transparent;color:var(--muted)}.tog[aria-pressed=true]{background:var(--green2);border-color:var(--green2);color:#fff;font-weight:700}
+.num{font:700 46px/1.1 var(--serif);color:var(--green)}
+nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;display:flex;background:var(--paper);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:5}
+nav button{flex:1;min-height:60px;color:var(--muted);font-size:16px}nav .on{color:var(--green);font-weight:700;box-shadow:inset 0 3px var(--green)}
+.modal{position:fixed;inset:0;background:rgba(20,32,25,.82);z-index:9;overflow:auto;padding:22px;text-align:center;color:#fff}.modal img{width:100%;max-width:380px;border-radius:14px;margin:12px auto;display:block}.modal a,.modal button{display:inline-block;min-height:48px;padding:10px 20px;border-radius:12px;background:#fff;color:var(--green);margin:5px;text-decoration:none}
+
+.sec{padding:44px 22px 8px}.sec h2{font-size:29px;margin-bottom:12px}.sec p+p{margin-top:12px}
+.ph{width:100%;display:block;aspect-ratio:3/2;object-fit:cover;border-radius:20px;margin:18px 0 8px}.cap{font-size:15px;color:var(--muted)}
+.big{font:600 27px/1.6 var(--serif);color:var(--green);margin:24px 0}
+.water{background:var(--green);color:#f7f9f5;margin-top:44px;padding:44px 22px}.water h2{color:#fff;font-size:29px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}.grid button{background:var(--paper);border-radius:16px;overflow:hidden;text-align:left}.grid img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.grid b{display:block;padding:9px 13px 0;color:var(--green);font-size:18px}.grid small{display:block;padding:0 13px 12px;font-size:15px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin:10px 0}.chips button{min-height:46px;padding:8px 16px;border-radius:24px;border:1.5px solid var(--line);background:var(--paper)}.chips .on{background:var(--green2);border-color:var(--green2);color:#fff}
+.post{background:var(--paper);border-radius:6px;padding:24px 20px;margin-top:20px;box-shadow:0 12px 30px rgba(50,55,42,.13)}
+.post label,.lab{display:block;font-weight:700;color:var(--green);margin-top:18px}.post label:first-child{margin-top:0}
+.post input,.post textarea{width:100%;font:inherit;border:0;border-bottom:1.5px solid #6f7d6b;background:transparent;padding:9px 2px;border-radius:0;color:var(--ink)}.post textarea{min-height:104px;resize:vertical}.post input:focus,.post textarea:focus{outline:0;border-color:var(--green);box-shadow:0 1.5px var(--green)}
+.err{color:#a23b22;min-height:28px;margin-top:10px}
+.ot{display:block;height:auto}
+.lead{position:relative}.ot.hi{position:absolute;right:12px;top:-88px;width:134px;animation:bob 3.6s ease-in-out infinite}
+.ot.mid{width:210px;margin:0 auto 14px}
+.say{display:flex;align-items:center;gap:12px;margin:8px 0 4px}.ot.sm{width:78px;flex:none}.ot.md{width:148px;flex:none}.say.soil{margin-top:28px}.say p{background:var(--sage);border-radius:16px;padding:9px 15px}
+.peek{height:150px;overflow:hidden;margin-top:14px}.peek .ot{width:176px;margin:0 auto}.peek+.post{margin-top:0;position:relative}
+@keyframes bob{50%{transform:translateY(-6px)}}@media(prefers-reduced-motion:reduce){.ot.hi{animation:none}}
+.home .lead{padding-top:6px}.demo{margin-top:20px}.two>.ph+div{margin-top:22px}
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:62%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:18px -22px 0;padding:0 22px 10px;scroll-padding:22px}.strip button{scroll-snap-align:start;text-align:left}.strip img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:16px;display:block}.strip b{display:block;color:var(--green);font-size:18px;padding-top:6px}
+.wideimg{aspect-ratio:3/2}
+.tone{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.tone img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block;border:3px solid transparent}.tone [aria-pressed=true] img{border-color:var(--green2)}.tone span{font-size:15px;color:var(--green)}.tt{min-height:60px;margin-top:8px;color:var(--green2)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.game{padding-top:12px}.st{display:flex;list-style:none;padding:0;gap:6px;margin-bottom:10px}.st li{flex:1}.st button{width:100%;min-height:44px;border-bottom:3px solid var(--line);color:var(--muted)}.st .on button{border-color:var(--green);color:var(--green);font-weight:700}.st button:disabled{opacity:.45}
+.bd{position:relative;aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:#e8c79a;user-select:none;-webkit-user-select:none}.game .bd{margin:0 -14px}.bd .bg{width:100%;height:100%;display:block}
+.pl{position:absolute;width:25.5%;transform:translate(-50%,-100%);padding:0;line-height:0;display:block}.pl.f{width:29%}.pl.h{transform:translate(-50%,0)}.pl img{width:100%;display:block;pointer-events:none;filter:drop-shadow(0 3px 3px rgba(70,40,20,.25))}.live .pl{touch-action:none}.live .pl{pointer-events:none}.pl u{position:absolute;inset:0 8%;pointer-events:auto}.pl.f u{top:38%}.pick .pl u{pointer-events:none}.pl i{pointer-events:auto}.live .pl.f i{top:40%;right:-2%}.pl.sel img{filter:drop-shadow(0 0 5px #fff) drop-shadow(0 0 5px #fff)}
+.pl i{position:absolute;right:2%;top:0;width:30px;height:30px;border-radius:50%;background:var(--clay);color:#fff;font:700 16px/30px "Noto Sans TC","PingFang TC",sans-serif;text-align:center;box-shadow:0 0 0 2px #fff}
+.sp{position:absolute;width:19%;height:15%;transform:translate(-50%,-62%);z-index:4;padding:0;visibility:hidden}.sp.h{transform:translate(-50%,-10%);height:24%}.sp:before{content:"";position:absolute;inset:18% 4%;border-radius:50%;border:2.5px solid #fff;background:rgba(255,255,255,.28)}
+.bd.pick .sp.g3,.bd.pick .sp.g2,.bd.pick .sp.g0{visibility:visible}.sp.g3:before{background:rgba(120,190,110,.75);box-shadow:0 0 14px #fff}.sp.g2:before{background:rgba(250,226,150,.6)}.sp.g0:before{opacity:.35}.sp.hv:before{border-width:5px}
+.pick .pl{pointer-events:none}
+.gh{position:fixed;z-index:20;transform:translate(-50%,-62%);pointer-events:none;filter:drop-shadow(0 8px 8px rgba(40,30,20,.3))}
+.pour{position:absolute;width:17%;transform:translate(-10%,-60%) rotate(0);z-index:6;animation:pour 1.2s}@keyframes pour{30%,80%{transform:translate(-10%,-60%) rotate(24deg)}}
+.bs{margin:8px 0;min-height:84px}.bs .ot{width:66px}.bs p{flex:1}
+.tr{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.tk{background:var(--paper);border:2px solid var(--line);border-radius:14px;padding:6px 4px;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}.tk img{height:52px;display:block;margin:auto;pointer-events:none;object-fit:contain}.tk span{font-size:15.5px;color:var(--green)}.tk.on{border-color:var(--green);background:var(--sage)}
+.act{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.act.two2{grid-template-columns:1fr 1fr}.act button{min-height:56px;border-radius:14px;border:1.5px solid var(--green2);color:var(--green);font-weight:600;background:var(--paper);padding:6px}
+.nm{margin-bottom:6px;color:var(--muted)}.nm b{color:var(--green);font-size:19px}.rw{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px}.game .cta{margin-top:10px}.cta:disabled{background:#b9b5a5}
+.pc{display:block;width:100%;aspect-ratio:3/4;background:var(--sage);margin:14px 0;box-shadow:0 10px 26px rgba(50,55,42,.18)}.tx{width:100%;font:inherit;border:1.5px solid #6f7d6b;border-radius:12px;background:var(--paper);padding:11px 13px;color:var(--ink)}.game .lab{display:block;font-weight:700;color:var(--green);margin-top:12px}
+@media(prefers-reduced-motion:reduce){.pour{animation:none}}
+@media(max-width:350px){.ot.hi{width:104px;top:-84px}}@media(min-width:900px){.ot.hi{right:10px;top:-170px;width:200px}.ot.mid{width:320px}body{background:var(--bg)}#app{max-width:none}.pad{max-width:640px;margin:auto}nav{max-width:none;justify-content:center}nav button{flex:0 0 150px}
+.photo{max-width:640px;margin:24px auto 0;border-radius:22px;aspect-ratio:4/3}
+.home{display:grid;grid-template-columns:44% 56%;align-items:center}.hero{order:2;height:86vh;max-height:none;background-position:100% center;-webkit-mask-image:linear-gradient(90deg,transparent,#000 16%);mask-image:linear-gradient(90deg,transparent,#000 16%)}.lead{margin:0 0 0 auto;width:100%;max-width:480px}.home h1{font-size:46px}
+.sec{max-width:1060px;margin:auto;padding-top:84px}.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}.two.rev>:first-child{order:2}.ph{max-height:620px;object-fit:cover}.water{padding:72px 22px}.water>div{max-width:640px;margin:auto}.wide{max-width:1060px!important}.strip{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:repeat(4,1fr);margin:22px 0 0;padding:0;gap:20px}.wideimg{max-width:1016px;aspect-ratio:2/1}.game .bd{margin:0}.tr{grid-template-columns:repeat(6,1fr)}.pc{max-width:440px;margin:14px auto}.tk{cursor:grab}.grid{grid-template-columns:repeat(4,1fr);gap:20px}}
+.strip small,.types small{display:block;font-size:15px;color:var(--muted)}
+.four{display:grid;gap:20px;margin-top:8px}.four h3{margin:14px 0 4px}.dirs{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:24px}.dirs div{background:var(--paper);padding:14px 15px}.dirs b{color:var(--clay);font-size:18px}.dirs p{font-size:15.5px;line-height:1.6;margin:0!important}
+.types{display:grid;gap:22px;margin-top:20px}.types button{text-align:left}.types .th{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:4px;border-radius:18px;overflow:hidden;aspect-ratio:3/2}.types .th img{width:100%;height:100%;object-fit:cover;min-height:0}.types .th img:first-child{grid-row:1/3}.types b{display:block;font:700 21px/1.4 var(--serif);color:var(--green);padding-top:9px}
+.fan{display:flex;justify-content:center;padding:14px 0 26px}.fan img{width:31%;max-width:180px;aspect-ratio:2/3;object-fit:cover;border-radius:14px;border:4px solid var(--paper);box-shadow:0 8px 18px rgba(50,55,42,.2);margin:0 -5.6%}.fan img:nth-child(1){transform:rotate(-12deg) translateY(16px)}.fan img:nth-child(2){transform:rotate(-6deg) translateY(4px)}.fan img:nth-child(3){position:relative;z-index:2;transform:translateY(-4px) scale(1.06)}.fan img:nth-child(4){transform:rotate(6deg) translateY(4px)}.fan img:nth-child(5){transform:rotate(12deg) translateY(16px)}
+.cta.light{background:#f7f9f5;color:var(--green)}
+.gh3 small{display:block;font:400 15.5px/1.5 "Noto Sans TC","PingFang TC",sans-serif;color:var(--muted)}
+.fp{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.fp button{background:var(--paper);border:2.5px solid transparent;border-radius:15px;overflow:hidden}.fp img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.fp b{display:block;color:var(--green);padding:6px 2px 8px;font-size:16.5px}.fs{display:grid;grid-template-columns:1fr 1fr;gap:10px}.fs button{text-align:left;background:var(--paper);border:2.5px solid transparent;border-radius:15px;padding:12px 14px}.fs b{display:block;color:var(--green);font-size:18px}.fs span{font-size:15px;line-height:1.5;display:block;color:var(--muted)}.fp [aria-pressed=true],.fs [aria-pressed=true]{border-color:var(--green2);background:var(--sage)}
+.deck{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px auto 8px;max-width:340px;perspective:1100px}.deck button{aspect-ratio:2/3;padding:0;transition:opacity .4s,transform .3s}.deck button:not(:disabled):not(.open):not(.off):hover{transform:translateY(-8px)}.deck button:disabled{opacity:.38;cursor:default}.deck .in{position:relative;display:block;width:100%;height:100%;transform-style:preserve-3d;transition:transform .7s}.deck .open .in{transform:rotateY(180deg)}.deck .off{opacity:.3}.bk,.fr{position:absolute;inset:0;border-radius:14px;box-shadow:0 8px 20px rgba(40,50,35,.26);backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}.bk{background:var(--green)}.bk img{width:100%;height:100%;object-fit:cover;display:block}.bk em{position:absolute;left:0;right:0;top:80%;transform:translateY(-50%);text-align:center;font:700 17px/1 var(--serif);letter-spacing:.18em;text-indent:.18em;color:var(--green)}.fr{transform:rotateY(180deg);background:var(--paper);padding:8px 8px 42px}.fr:after{content:"";position:absolute;inset:4px;border:1.5px solid #b98f4a;border-radius:11px;pointer-events:none}.fr em{position:absolute;left:0;right:0;bottom:12px;text-align:center;font:700 18px/1.3 var(--serif);letter-spacing:.08em;color:var(--green)}.fr img{width:100%;height:100%;object-fit:cover;border-radius:8px;display:block}
+.fres{padding-top:24px;scroll-margin-top:10px}.ftwo{margin-top:8px}.ftwo .ph{aspect-ratio:1;object-fit:cover}
+.pair{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:var(--paper);border-radius:16px;padding:10px;margin-top:10px}.pair img{width:76px;height:76px;object-fit:cover;border-radius:12px;flex:none}.pair span{font-size:15.5px;line-height:1.6}.pair b{display:block;font-size:18px;color:var(--green)}
+.sk{margin-top:18px}.sk details{border-bottom:1px solid var(--line)}.sk summary{min-height:56px;padding:13px 0;font:600 21px/1.4 var(--serif);color:var(--green);cursor:pointer}.sk ol{padding-left:24px}.sk li{padding:4px 0}.do{background:var(--sage);border-radius:14px;padding:13px 16px;margin:10px 0 20px}.do b{display:block;color:var(--green)}.cap a{color:var(--green2);display:inline-block;padding:6px 0}
+@media(max-width:350px){nav button{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.deck .in{transition:none}}
+@media(min-width:900px){.four{grid-template-columns:repeat(4,1fr);gap:32px}.dirs{grid-template-columns:repeat(4,1fr)}.types{grid-template-columns:repeat(3,1fr)}.fp{grid-template-columns:repeat(6,1fr)}.fs{grid-template-columns:repeat(3,1fr)}.deck{grid-template-columns:repeat(4,1fr);max-width:none;gap:24px;margin:22px 0 14px}.bk em{font-size:21px}}
+.wel{display:none}.quick{margin-top:20px}.quick p{font-weight:700;color:var(--green)}.quick .chips button{background:rgba(255,253,247,.9)}
+.wg{display:grid;grid-template-columns:1fr 1fr;gap:5px;border-radius:20px;overflow:hidden;margin:18px 0}.wg img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.wl{counter-reset:a;list-style:none;padding:0}.wl li{display:grid;grid-template-columns:42px 1fr;padding:13px 0;border-bottom:1px solid var(--line)}.wl li:before{counter-increment:a;content:counter(a);font:700 27px/1.2 var(--serif);color:var(--clay)}.wl b{display:block;color:var(--green)}
+@media(min-width:900px){.wg{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:900px){.lead>.ot.hi{display:none}.wel{display:flex;align-items:center;gap:14px;margin-bottom:12px}.wel .ot{width:110px;flex:none}.wel p{background:var(--paper);border-radius:18px 18px 18px 4px;padding:10px 18px;font-size:17px}}
+@media(min-width:1100px){.home{display:block;position:relative;height:min(calc(100vh - 61px),60vw);min-height:600px;overflow:hidden}.hero{position:absolute;inset:0;height:100%;background-position:right center;-webkit-mask-image:none;mask-image:none}.lead{position:relative;height:100%;width:36%;max-width:540px;margin:0 0 0 max(4vw,calc((100vw - 1500px)/2));padding:10px 0;display:flex;flex-direction:column;justify-content:center}.lead>.ot.hi{display:none}.lead>.tag{font-size:17px}.home h1{font-size:clamp(46px,4.3vw,66px);line-height:1.25;margin:2px 0 10px}.home .lead>p{font-size:18px}.home .cta,.home .ghost{margin-top:0}.btns{display:grid;grid-template-columns:1.15fr 1fr;gap:10px;margin-top:20px}.home .ghost{min-height:58px;background:rgba(255,253,247,.75)}.wel{display:flex;align-items:center;gap:14px;margin-bottom:12px}.wel .ot{width:118px;animation:bob 3.6s ease-in-out infinite}.wel p{background:var(--paper);border-radius:18px 18px 18px 4px;padding:10px 18px;font-size:17px}.quick{margin-top:18px}}
+@media(min-width:1100px) and (max-height:760px){.wel .ot{width:84px}.home h1{font-size:44px}}
+@media(prefers-reduced-motion:reduce){.wel .ot{animation:none}}
+
+html{scroll-padding-bottom:96px;scroll-padding-top:20px}body{overflow-x:hidden}#app{overflow-x:clip;padding-bottom:calc(92px + env(safe-area-inset-bottom))}body.lock{overflow:hidden}
+.brand{display:none}nav button i{font-style:normal;display:inline-block;min-width:20px;height:20px;border-radius:10px;background:var(--clay);color:#fff;font-size:12.5px;line-height:20px;margin-left:4px;vertical-align:2px}
+body.quiz nav{display:none}body.quiz #app{padding-bottom:30px}
+.sub{font-size:17.5px;color:var(--ink)}.lead .sub{margin-top:2px}
+.steps{list-style:none;padding:0;counter-reset:s;display:grid;gap:12px;margin:14px 0 4px}.steps li{counter-increment:s;background:var(--paper);border-radius:18px;padding:16px 18px 16px 64px;position:relative}.steps li:before{content:counter(s);position:absolute;left:18px;top:15px;width:32px;height:32px;border-radius:50%;background:var(--sage);color:var(--green);font:700 18px/32px var(--serif);text-align:center}.steps b{display:block;color:var(--green);font-size:18px}.steps span{font-size:16px;color:var(--muted)}
+.cta.narrow{max-width:420px}
+.duo{display:grid;gap:34px}.dcard .ph,.dcard .demo{margin:0 0 14px}.dcard h2{font-size:26px}
+.foot{border-top:1px solid var(--line);margin:48px 22px 0;padding:26px 0 10px;text-align:center}.foot p+p{margin-top:6px}.foot .link{margin:0 10px}
+.ttl{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.strip.sm{grid-auto-columns:38%}.strip.sm img{aspect-ratio:4/3}.strip.sm b{font-size:16px}
+.chips [aria-pressed=true],.chips [aria-checked=true],.chips .on{background:var(--green2);border-color:var(--green2);color:#fff;font-weight:600}
+.resbar{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;background:var(--paper);border:1.5px solid var(--line);border-radius:16px;padding:12px 16px;margin:16px 0 4px;scroll-margin-top:14px}.resbar b{font-size:20px;color:var(--green)}.resbar span{color:var(--muted);flex:1;min-width:0}.resbar .link{min-height:40px;padding:4px 0}
+.note .link{display:block}
+.more{margin-top:30px;border-top:1px solid var(--line)}.more summary{min-height:56px;padding:14px 0;font:600 20px/1.4 var(--serif);color:var(--green);cursor:pointer}
+.pt{display:inline-block;font-style:normal;font-size:13.5px;line-height:1.4;padding:2px 9px;border-radius:10px;margin:0 13px 12px}.pt.safe{background:#e2efdc;color:#2c5a33}.pt.bad{background:#fbe4d8;color:#8a3f1c}.pt.unk{background:#eef0ea;color:#5c6158}.grid small{padding-bottom:6px}
+dd.warn{color:#8a3f1c}
+.back{margin-top:18px;padding:8px 14px 8px 0}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(80px + env(safe-area-inset-bottom));z-index:8;display:flex;align-items:center;gap:12px;background:var(--green);color:#fff;border-radius:16px;padding:10px 10px 10px 18px;box-shadow:0 8px 22px rgba(20,40,25,.3);width:max-content;max-width:calc(100% - 28px);font-size:16px}.toast button{min-height:44px;padding:6px 14px;border-radius:12px;background:#fff;color:var(--green);font-weight:700}
+.qtop{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:var(--muted)}.qtop .link{min-height:44px}.opt[aria-pressed=true]{border-color:var(--green2);background:var(--sage)}
+.rp{aspect-ratio:auto;height:34vh;min-height:200px}.cp{aspect-ratio:auto;height:38vh;min-height:220px}
+.sticky{position:sticky;bottom:calc(76px + env(safe-area-inset-bottom));z-index:4;padding:10px 0 4px;background:linear-gradient(transparent,var(--bg) 30%)}.sticky .cta{margin-top:0}.two-b{display:grid;grid-template-columns:1.25fr 1fr;gap:10px}.two-b .ghost{margin-top:0;min-height:58px;background:var(--paper)}
+.facts{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}.facts li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:5px 12px;font-size:15.5px}.facts li.pt{margin:0;border:0}
+.row{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line)}.rowb{flex:1;display:flex;align-items:center;gap:13px;padding:10px 0;text-align:left;min-height:72px}.rowb img{width:52px;height:52px;border-radius:12px;object-fit:cover}.rowb span{flex:1;font-size:18px}.rowb em{font-style:normal;color:var(--green2)}.rm{min-height:44px;padding:0 10px;color:var(--muted);font-size:15px}
+.mrow{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:60px;background:var(--paper);border-radius:16px;padding:10px 18px;margin-top:10px;text-align:left;font-size:17.5px;color:var(--green)}
+.fst{display:flex;list-style:none;padding:0;gap:8px;margin:6px 0 2px}.fst li{flex:1;text-align:center;font-size:14.5px;padding:6px 4px;border-radius:10px;background:var(--paper);color:var(--muted)}.fst li.ok{background:var(--sage);color:var(--green);font-weight:700}.fst li.ok:before{content:"✓ "}
+.deck.wig button:not(:disabled){animation:wig .7s}@keyframes wig{25%{transform:translateY(-8px) rotate(-2deg)}60%{transform:translateY(-4px) rotate(2deg)}}
+.modal{position:fixed;inset:0;z-index:30;background:rgba(20,32,25,.84);display:flex;align-items:center;justify-content:center;padding:16px;overflow:hidden}.mbox{position:relative;width:100%;max-width:420px;max-height:100%;display:flex;flex-direction:column;align-items:center;color:#fff;text-align:center}.mbox p{margin:6px 44px 8px}.mbox img{max-width:100%;max-height:calc(100dvh - 170px);object-fit:contain;border-radius:12px;margin:0;display:block}.mact{display:flex;gap:10px;margin-top:12px}.mact a,.mact button{min-height:48px;padding:10px 26px;border-radius:12px;background:#fff;color:var(--green);text-decoration:none;font-weight:600;margin:0}.mx{position:absolute;right:-4px;top:-6px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.18);color:#fff;font-size:28px;line-height:44px}
+.sp{min-height:44px}
+.photo,.grid img,.strip img,.alt img,.pair img,.types img,.fp img,.rowb img{filter:saturate(.9) brightness(1.03)}
+.pc{max-width:300px;margin:16px auto}
+@media(min-width:900px){
+nav{top:0;bottom:auto;border-top:0;border-bottom:1px solid var(--line);justify-content:center;padding:0 max(24px,calc((100vw - 1100px)/2))}nav .brand{display:flex;align-items:center;gap:8px;margin-right:auto;flex:0 0 auto;font:700 21px/1 var(--serif);color:var(--green)}.brand img{width:40px;height:40px;object-fit:contain}nav button{flex:0 0 auto;padding:0 22px;min-height:64px}nav .on{box-shadow:inset 0 -3px var(--green)}
+#app{padding-top:64px;padding-bottom:40px}.toast{bottom:24px}.sticky{bottom:16px}
+.sec{max-width:1100px;padding-left:clamp(32px,5vw,64px);padding-right:clamp(32px,5vw,64px)}.pad.wide{max-width:1100px;padding-left:clamp(32px,5vw,64px);padding-right:clamp(32px,5vw,64px)}
+.steps{grid-template-columns:repeat(3,1fr)}.duo{grid-template-columns:1fr 1fr;align-items:start}.dcard .ph{aspect-ratio:4/3}
+.strip.sm{grid-template-columns:repeat(8,1fr)}.chips.row{flex-wrap:wrap}
+.rtop,.ctop{max-width:1100px;margin:28px auto 0;padding:0 clamp(32px,5vw,64px);display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}.rtop .photo,.ctop .photo{margin:0;height:auto;aspect-ratio:1;max-width:none;position:sticky;top:84px}.rtop .pad,.ctop .pad{padding:0;margin:0;max-width:none}.ctop+.pad{max-width:1100px;padding-left:clamp(32px,5vw,64px);padding-right:clamp(32px,5vw,64px)}.ctop+.pad dl{max-width:760px}
+.gl{max-width:1100px;display:grid;grid-template-columns:1.45fr 1fr;gap:12px 32px;align-items:start;padding-left:clamp(32px,5vw,64px);padding-right:clamp(32px,5vw,64px)}.gl .st{grid-column:1/-1}.gl .gside{padding-top:4px}.gl .tr{grid-template-columns:repeat(3,1fr)}
+.foot{max-width:1100px;margin:60px auto 0}
+}
+@media(min-width:1100px){.home{height:min(calc(100vh - 64px),60vw)}}
+.ctop .pad,.rtop .pad{padding-bottom:6px}.pad.wide>h3{margin:22px 0 8px}
+@media(max-width:899px){.chips.row{flex-wrap:nowrap;overflow-x:auto;margin-left:-22px;margin-right:-22px;padding:2px 22px 6px;scrollbar-width:none}.chips.row::-webkit-scrollbar{display:none}.chips.row button{flex:none}}
+
+/* ---- 第三輪 ---- */
+:root{--gut:clamp(24px,3.5vw,40px);--maxw:1100px}
+.h1{font-size:30px;line-height:1.35;margin:6px 0 12px}.name{font-size:36px}
+.back.top{margin:0 0 6px;padding:8px 14px 8px 0}
+.frow{margin-top:8px}.fl{display:block;font-size:14.5px;font-weight:700;color:var(--green);letter-spacing:.04em}.filters .chips{margin:4px 0 0}
+.toast.slim.up{top:calc(10px + env(safe-area-inset-top));bottom:auto}
+.pls{margin-top:26px}.pls p{font-weight:700;color:var(--green)}.pls .chips button{min-height:44px;padding:6px 16px}
+.lostbar{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:#f1ede2;border:1px solid #e4dccb;border-radius:14px;padding:12px 16px;margin-top:22px;font-size:15.5px;line-height:1.6;color:var(--ink)}.lostbar b{color:var(--clay);margin-right:8px}.lostbar u{display:inline-block;margin-left:6px;color:var(--green2);text-underline-offset:4px}.lostbar em{font-style:normal;color:var(--green2);font-size:20px;flex:none}
+.learn{background:var(--paper);border:1.5px solid var(--line);border-radius:16px;padding:12px 16px;margin:8px 0 10px}.learn b{color:var(--green)}.learn ul{margin:4px 0 0;padding-left:22px}.learn li{padding:2px 0;font-size:16px}.lrn{margin-bottom:4px}.lrn button{font-size:15.5px;line-height:1.35}
+.pl.h{width:17%}
+nav button{position:relative}nav button i{position:absolute;top:8px;right:calc(50% - 34px);margin:0}
+.cap a{display:inline-flex;align-items:center;min-height:44px;padding:0 2px}
+.sticky{margin:0 -22px;padding:22px 22px 6px;background:linear-gradient(rgba(247,249,245,0),var(--bg) 38%)}
+.ftwo{align-items:start}.fimg{object-position:center top}
+.fr img,.fan img:not(:nth-child(3)){filter:saturate(.72) brightness(1.07) contrast(.96)}
+.demo.day .bd{filter:saturate(.7) brightness(1.08) contrast(.96)}
+@media(min-width:900px){
+html{scroll-padding-top:84px}.resbar,.fres{scroll-margin-top:16px}
+nav{padding:0 max(var(--gut),calc((100% - var(--maxw))/2 + var(--gut)))}nav .brand{padding-left:0}nav button:last-child{padding-right:0}nav button i{top:12px;right:2px}#nM{padding-right:26px}
+.pad:not(.lead),.pad.wide,.sec,.gl{max-width:var(--maxw)!important;margin-left:auto;margin-right:auto;padding-left:var(--gut)!important;padding-right:var(--gut)!important}
+.pad:not(.wide):not(.game):not(.lead):not(.rtop .pad):not(.ctop .pad)>*{max-width:720px}
+.rtop,.ctop{max-width:var(--maxw);padding:0 var(--gut)}.rtop .pad,.ctop .pad{padding:0!important}
+.photo{margin-left:auto;margin-right:auto}.wideimg{max-width:calc(var(--maxw) - 2 * var(--gut));border-radius:22px;margin-top:24px}
+.foot{max-width:calc(var(--maxw) - 2 * var(--gut));margin-left:auto;margin-right:auto}
+.home .lead{padding-left:var(--gut)}
+.h1{font-size:38px;margin:8px 0 14px}.name{font-size:44px}
+.frow{display:flex;align-items:center;gap:14px;margin-top:4px}.fl{flex:0 0 5.6em}.filters .chips{margin:2px 0}.filters .chips button{min-height:38px;padding:3px 14px;font-size:15.5px}
+.pad.wide>.ttl .h1{margin:0 0 6px}.resbar{margin-top:12px;padding:8px 16px}
+.lostbar{max-width:none}
+.duo .demo{margin-top:0}
+}
+@media(min-width:900px){.sticky{margin:0;padding:12px 0 4px}}
+.filters .chips.row{border-bottom:0;gap:8px}
+.fb{margin-top:14px;align-items:stretch}.fb .cta,.fb .ghost{margin-top:0;min-height:56px}
+@media(max-width:899px){.sticky{bottom:calc(60px + env(safe-area-inset-bottom));padding:26px 22px 12px;background:linear-gradient(rgba(247,249,245,0),var(--bg) 26px)}}
+.types{grid-template-columns:1fr 1fr;gap:16px 12px}.types .th{border-radius:14px;gap:3px}.types b{font-size:18px;padding-top:6px}.types small{font-size:14px;line-height:1.5}
+@media(min-width:900px){.filters .chips.row{padding:0;margin:2px 0}.pad.wide:has(.filters){padding-top:14px}.gh3{display:flex;align-items:baseline;gap:12px;margin:12px 0 0!important}.filters+.resbar{margin-top:8px}.gh3 small{display:inline}.gh3+.grid,.resbar+.grid{margin-top:12px}
+.sec{padding-top:60px}.types{grid-template-columns:repeat(6,1fr);gap:16px}.types b{font-size:17px}.foot{margin-top:44px}}
+@media(min-width:1100px){.home .lead{padding-left:0}.lead{margin-left:max(var(--gut),calc((100% - var(--maxw))/2 + var(--gut)))!important;padding-left:0}}
+.compact-home{display:block;position:relative;max-width:none;margin:0;padding:0}
+.compact-home .hero{position:relative;width:100%;height:auto;aspect-ratio:16/10;min-height:240px;max-height:420px;background-size:cover;background-position:72% center;mask-image:none;-webkit-mask-image:none;border-radius:0}
+.compact-home .lead{position:relative;max-width:640px;margin:0 auto!important;padding:22px 22px 8px!important}
+.compact-home h1{font-size:clamp(32px,6vw,52px);line-height:1.25;margin:10px 0}
+.compact-home .wel{display:flex;gap:12px;align-items:center;margin:0 0 8px}
+.compact-home .wel .ot{width:72px;position:static}.compact-home .wel p,.compact-home .sub{margin:6px 0;font-size:17px;line-height:1.6}
+.compact-home .quick{margin:16px 0}.compact-home .quick .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.compact-home .quick button{min-height:44px;padding:6px 14px}
+.home-picks{grid-column:1/-1;order:2}.home-picks h2{margin:0}.home-picks .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.home-picks .grid img{height:auto;aspect-ratio:1;object-fit:cover}
+#clr,#clr2{min-height:44px}.filters .chips.row{scroll-padding-inline:8px;padding-inline:3px}
+#res,.gside,#out h2,.deck{scroll-margin-top:14px}
+.cta:disabled{color:#383b30}
+@media(min-width:900px){.filters .frow:last-child,#res,#out,.deck{scroll-margin-top:82px}}
+@media(hover:hover){.cta:not(:disabled):hover,.chips button:hover,.grid button:hover{filter:brightness(.92)}}
+@media(min-width:1100px){
+  .compact-home{height:auto!important;min-height:0!important;overflow:visible!important;display:block!important}
+  .compact-home .hero{position:absolute;inset:0 0 auto 0;height:min(calc(100vh - 64px),680px);max-height:none;aspect-ratio:auto;min-height:560px}
+  .compact-home .lead{min-height:min(calc(100vh - 64px),680px);width:min(460px,38vw);max-width:none;margin:0 0 0 max(48px,calc((100% - 1100px)/2))!important;padding:24px 0!important;display:flex;flex-direction:column;justify-content:center;z-index:1}
+  .home-picks{position:relative;z-index:1;background:var(--bg);padding:36px max(48px,calc((100% - 1100px)/2)) 8px}
+}
+@media(max-width:899px){
+  .compact-home .hero{min-height:230px;max-height:320px;aspect-ratio:4/3}
+  .compact-home .cta{min-height:52px;margin-top:14px}
+  .sticky{position:static;margin:0;padding:10px 0;background:none}
+  .toast:not(.slim){top:12px;bottom:auto}
+  .completed .gside{padding-bottom:16px}
+}
+
+.extra-filters summary,#view-res{min-height:44px}
+.extra-filters summary{cursor:pointer;padding-block:10px}
+.pet-label,.pet-hazard{display:block;color:#66351d;background:#fff3df;font-size:11px;line-height:1.25;border-radius:4px;padding:2px 4px}
+.pet-hazard{position:absolute;top:100%;left:50%;transform:translateX(-50%);white-space:nowrap}
+@media(min-width:900px){
+  .extra-filters:not([open])>.frow{display:flex}
+  .extra-filters summary{display:none}
+}
+@media(max-width:899px){
+  .filters .frow{margin-top:0}.filters .chips.row{margin-block:0}
+  .filters:has(.extra-filters:not([open])) + .resbar + .gh3{margin-top:6px}
+  .pad.wide:has(.filters)>.grid img{aspect-ratio:4/3}
+}
+.pc{height:auto;aspect-ratio:3/4}
+#dk{scroll-margin-top:82px}
+
+.filter-status{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;color:var(--ink);font-weight:650}
+.filter-status[hidden]{display:none}
+.filter-status button{min-height:44px}
+@media(max-width:380px){
+ .filter-status{position:sticky;top:0;z-index:3;background:var(--bg)}
+ .pad.wide:has(.filters){padding-top:10px}
+ .filters .chips button{min-height:44px}
+ .filters details[open] .frow{margin-block:0}
+ .filters .fl{line-height:1.15}
+ .filters + .resbar{margin-top:4px}
+}
+
+/* mk: 行銷轉換首頁段落 */
+.mk{max-width:var(--maxw);margin:0 auto;padding:56px var(--gut)}
+.mk h2{font-family:var(--serif);font-size:clamp(26px,4.4vw,36px);color:var(--green);margin:0 0 20px;line-height:1.35}
+.mk p{font-size:17px;line-height:1.8;color:var(--ink)}
+.mk .mk-sub{margin:-10px 0 22px;color:var(--muted)}
+.mk-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.mk-pain figure{margin:0;background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.mk-pain img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.mk-pain figcaption{padding:16px 18px 20px}.mk-pain b{display:block;font-size:19px;color:var(--green);margin-bottom:6px;font-family:var(--serif)}
+.mk-pain span{font-size:16px;line-height:1.7;color:var(--muted)}
+.mk-story{background:#fff;max-width:none}.mk-story .mk-two{max-width:var(--maxw);margin:0 auto;display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center}
+.mk-story .mk-img{width:100%;border-radius:18px;display:block}.mk-k{color:var(--clay)!important;font-size:15px!important;margin:0 0 6px;letter-spacing:.08em}
+.mk-how ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.mk-how li{background:var(--sage);border-radius:18px;padding:22px 20px}.mk-how em{font-style:normal;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--green);color:#fff;font-weight:700;margin-bottom:10px}
+.mk-how b{display:block;font-size:19px;color:var(--green);margin-bottom:6px;font-family:var(--serif)}.mk-how span{font-size:16px;line-height:1.7}
+.mk-cor article{background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.mk-cor img{width:100%;aspect-ratio:4/3.4;object-fit:cover;display:block}.mk-cor article>div{padding:16px 18px 20px}
+.mk-cor b{font-family:var(--serif);font-size:20px;color:var(--green)}.mk-cor p{font-size:16px;margin:8px 0 12px;color:var(--muted)}
+.mk-tags{display:flex;flex-wrap:wrap;gap:8px}.mk-tags button{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 14px;font-size:15px;color:var(--green2);min-height:40px;cursor:pointer}
+.mk-try>div{display:flex;gap:24px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px}
+.mk-try .ot{width:120px;flex:none}.mk-try h2{margin-bottom:8px}.mk-try p{margin:0 0 16px}
+.mk-btns{display:flex;flex-wrap:wrap;gap:10px}.mk-btns .cta{width:auto;padding:0 28px}.mk .ghost{border:1px solid var(--green);background:transparent;color:var(--green);border-radius:999px;padding:0 20px;min-height:48px;font-size:16px;cursor:pointer}
+.mk-end{text-align:center;padding-bottom:120px}.mk-end .ot{width:120px;margin:0 auto 6px;display:block}.mk-end p{max-width:560px;margin:0 auto 22px}.mk-end .cta{max-width:420px;margin:0 auto}
+.compact-home .lead .link{display:block;margin-top:14px}
+@media(max-width:760px){.mk{padding:40px 22px}.mk-row{grid-template-columns:1fr;gap:18px}.mk-story .mk-two{grid-template-columns:1fr;gap:22px}.mk-story{padding:40px 22px}
+.mk-how ol{grid-template-columns:1fr 1fr;gap:12px}.mk-how li{padding:16px}.mk-try>div{flex-direction:column;text-align:center;padding:22px}.mk-try .ot{width:96px}.mk-btns{justify-content:center}.mk-btns .cta{width:100%}
+.mk-pain img{aspect-ratio:4/3}.mk-cor img{aspect-ratio:4/3}}
+@media(max-width:400px){.mk-how ol{grid-template-columns:1fr}}
+.compact-home h1.mk-h1{font-size:min(40px,8.4vw)!important;line-height:1.35}.mk-h1 span{display:block;white-space:nowrap}
+.mk-story p{margin:0 0 12px}.mk-btns button{width:auto!important;flex:0 0 auto}
+@media(max-width:760px){.mk-pain figure{display:grid;grid-template-columns:42% 1fr;align-items:center}.mk-pain img{aspect-ratio:1;height:100%}.mk-pain figcaption{padding:12px 14px}.mk-pain b{font-size:17px}.mk-pain span{font-size:15px}.mk-btns button{flex:1 1 100%}}
+</style></head><body><main id="app"></main>
+<nav aria-label="主選單"><button id="brand" class="brand" aria-label="植覺配首頁"><img src="img/c8295241cfe0.webp" alt="">植覺配</button><button id="nC">首頁</button><button id="nP">找植物</button><button id="nF">翻牌</button><button id="nB">陽台</button><button id="nM">我的</button></nav>
+<script>
+const DATA=[{"name": "龜背芋", "places": ["客廳", "窗邊"], "light": "明亮散射", "lightNote": "喜歡明亮但不直曬的位置；斑葉品種需要更多光。", "water": "手指插進盆土，上面約 1/4～1/3 乾了再澆透。冬天乾得慢，先摸土再決定。", "difficulty": "易", "mistake": "放在暗角又一直澆水，根泡在濕土裡。", "yellowLeaf": "先摸深處的土是不是一直濕，再看底盤有沒有積水。", "petCat": "有毒", "petDog": "有毒", "oneLine": "葉子一片片打開，客廳就有了主角。", "confidence": "高", "latin": "Monstera deliciosa", "hydro": null, "pair": [{"name": "黃金葛", "reason": "都喜歡散射光，也都等表土乾再澆"}, {"name": "合果芋", "reason": "都怕直曬、喜歡溫暖"}], "img": "img/92686c318e05.jpg"}, {"name": "琴葉榕", "places": ["客廳", "窗邊"], "light": "明亮散射", "lightNote": "放在室內最亮的窗邊，避開午後西曬。想移到戶外，要慢慢讓它適應。", "water": "表土乾了再澆透，別讓它長期濕，也別整盆乾透；太乾太濕都會掉葉。", "difficulty": "中", "mistake": "買回來就放暗處，或忽乾忽濕。", "yellowLeaf": "先看土是太濕還是乾透，再看有沒有被西曬曬到。", "petCat": "有毒", "petDog": "有毒", "oneLine": "葉子像小提琴，站在窗邊就很有樣子。", "confidence": "高", "latin": "Ficus lyrata", "hydro": null, "pair": [{"name": "龜背芋", "reason": "都適合明亮、不直曬的客廳"}, {"name": "發財樹", "reason": "都怕直曬傷葉，也怕積水"}], "img": "img/256a2de58039.jpg"}, {"name": "小豆樹", "places": ["客廳", "窗邊", "半開放陽台"], "light": "明亮散射", "lightNote": "幼株耐陰，適合室內明亮窗邊；長大後在戶外可全日照，要慢慢適應。", "water": "表土一乾就澆透，新葉有點軟就是缺水了。夏天乾得快，要勤看土。", "difficulty": "中", "mistake": "以為耐陰就放暗處，或讓盆土乾過頭。", "yellowLeaf": "先摸土是不是乾透，再看最近有沒有換位置、光線變暗。", "petCat": "資料不足", "petDog": "資料不足", "oneLine": "細細的葉子很輕，像把一小棵樹帶回家。", "confidence": "中", "latin": "Radermachera sinica", "hydro": null, "pair": [{"name": "圓葉竹柏", "reason": "幼株都耐陰，放明亮處長得好"}, {"name": "福祿桐", "reason": "都不耐乾，表土乾了就要澆"}], "img": "img/16ca9a7a1305.jpg"}, {"name": "發財樹", "places": ["客廳", "玄關", "窗邊"], "light": "明亮散射", "lightNote": "喜歡散射光，或有一點日照的半日照；室內植株突然直曬會焦葉。", "water": "表土乾了再澆透，底盤的水要倒掉。冬天土乾得慢，少澆一點。", "difficulty": "易", "mistake": "底盤積水，根就爛了。", "yellowLeaf": "先看有沒有積水和爛根，再看空氣是不是太乾、是否太久沒施肥。", "petCat": "安全", "petDog": "安全", "oneLine": "編成辮子的樹幹，看起來就很有喜氣。", "confidence": "中", "latin": "Pachira aquatica", "hydro": null, "pair": [{"name": "龜背芋", "reason": "都喜歡散射光，也怕積水"}, {"name": "圓葉椒草", "reason": "都適合室內亮處，ASPCA 也都列無毒"}], "img": "img/8a4c7a8ef531.jpg"}, {"name": "巴西鐵樹", "places": ["客廳"], "light": "明亮散射", "lightNote": "明亮、隔著紗簾的光最好。直曬會傷葉子，太暗葉子會變窄。", "water": "春到秋讓土保持微濕，表土乾了就澆透；冬天減少。", "difficulty": "易", "mistake": "放在太陽直曬的窗邊，或冬天還照夏天的量澆。", "yellowLeaf": "先摸土是不是一直濕，再看有沒有曬到直射光。只有葉尖變褐，多半是空氣太乾或水質。", "petCat": "有毒", "petDog": "有毒", "oneLine": "一根木幹、一把長葉子，客廳角落就有了高度。", "confidence": "高", "latin": "Dracaena fragrans", "hydro": null, "pair": [{"name": "龜背芋", "reason": "都喜歡散射光，一高一寬，客廳就有層次"}, {"name": "粗肋草", "reason": "放在腳邊，補上低處的葉色"}], "img": "img/8df39b385425.jpg"}, {"name": "金錢樹", "places": ["玄關", "客廳", "書桌"], "light": "耐陰", "lightNote": "低光也能活，明亮散射光長得更好；直曬會燙傷葉子。", "water": "盆土整盆乾透再澆。冬天幾乎不長，更要忍住。", "difficulty": "易", "mistake": "太關心它，一直澆水。", "yellowLeaf": "先停水，摸深處的土，再檢查地下塊莖有沒有軟爛。", "petCat": "有毒", "petDog": "有毒", "oneLine": "出門幾天忘了它，它也不太計較。", "confidence": "高", "latin": "Zamioculcas zamiifolia", "hydro": null, "pair": [{"name": "虎尾蘭", "reason": "都耐陰耐旱，澆水節奏一樣"}, {"name": "粗肋草", "reason": "都能待在光線較弱的室內"}], "img": "img/2c52056b6038.jpg"}, {"name": "福祿桐", "places": ["玄關", "客廳", "窗邊", "半開放陽台"], "light": "明亮散射", "lightNote": "室內放明亮處，可曬一點早上的太陽；戶外可半日照以上，但要先適應強光。", "water": "表土約一個指節乾了就澆透，別等整盆乾透。冬天少一點，但別斷水。", "difficulty": "中", "mistake": "怕積水就不敢澆，結果乾到掉葉。", "yellowLeaf": "太乾和太濕都會黃葉，先摸土分辨是哪一種。", "petCat": "有毒", "petDog": "有毒", "oneLine": "葉子圓圓的，放在門口，回家看了就開心。", "confidence": "中", "latin": "Polyscias spp.", "hydro": null, "pair": [{"name": "小豆樹", "reason": "都不耐乾，也喜歡明亮位置"}, {"name": "孔雀木", "reason": "同是五加科，都怕嚴重缺水"}], "img": "img/c4edab13a93a.jpg"}, {"name": "虎尾蘭", "places": ["玄關", "客廳", "書桌", "窗邊", "全日照陽台"], "light": "耐陰", "lightNote": "很能適應，暗處也能撐；但長期太暗，葉子會變軟、斑紋變淡。", "water": "盆土整盆乾透再澆。冬天更少，寧可乾也不要濕。", "difficulty": "易", "mistake": "放在暗處，又照一般植物的頻率澆水。", "yellowLeaf": "先摸葉子基部有沒有軟爛，再看土是不是一直濕。", "petCat": "有毒", "petDog": "有毒", "oneLine": "站得直直的，不吵不鬧，也不太需要照顧。", "confidence": "高", "latin": "Dracaena trifasciata", "hydro": null, "pair": [{"name": "金錢樹", "reason": "都耐陰耐旱，可以一起少澆水"}, {"name": "多肉小盆", "reason": "都要乾透再澆；多肉放更亮的那一側"}], "img": "img/7f6012d1f911.jpg"}, {"name": "圓葉椒草", "places": ["書桌", "玄關", "窗邊"], "light": "明亮散射", "lightNote": "喜歡明亮散射光，可以忍受一陣子低光；強光直曬會燒葉。", "water": "葉子會存水，表土乾了再少量澆透。冬天和濕冷天要等更乾。", "difficulty": "易", "mistake": "看它小小一盆，就天天給水。", "yellowLeaf": "多半是澆太多，先看土是否一直濕。", "petCat": "安全", "petDog": "安全", "oneLine": "小小一盆，葉子厚厚的，放桌角剛剛好。", "confidence": "高", "latin": "Peperomia obtusifolia", "hydro": null, "pair": [{"name": "發財樹", "reason": "都適合室內亮處，也都怕積水"}, {"name": "吊蘭", "reason": "都喜歡散射光，ASPCA 也都列無毒"}], "img": "img/7b0bb490cfe8.jpg"}, {"name": "孔雀木", "places": ["書桌", "窗邊", "客廳", "半開放陽台"], "light": "明亮散射", "lightNote": "幼株耐陰，適合明亮窗邊；成株可半日照到全日照，搬到戶外要慢慢適應。", "water": "表土乾了就澆，別讓整盆乾透，嚴重缺水會掉葉。", "difficulty": "中", "mistake": "突然從室內搬去曬太陽，或忘了澆水。", "yellowLeaf": "先看是不是乾過頭，再看最近有沒有突然變強光或換位置。", "petCat": "安全", "petDog": "安全", "oneLine": "細細的葉子像羽毛，影子也很好看。", "confidence": "中", "latin": "Plerandra elegantissima", "hydro": null, "pair": [{"name": "福祿桐", "reason": "都喜歡明亮處，也怕乾過頭"}, {"name": "小豆樹", "reason": "幼株都能放窗邊，水分需求相近"}], "img": "img/22ab90351e1a.jpg"}, {"name": "粗肋草", "places": ["客廳", "書桌", "玄關"], "light": "耐陰", "lightNote": "低光也能養，散射光下葉色更好；避免直曬。", "water": "表土乾了再澆，春到秋可以勤一點，冬天減少。別用冰水。", "difficulty": "易", "mistake": "冬天還照夏天的量澆，根就爛了。", "yellowLeaf": "先看土是不是太濕，再看有沒有吹到冷風。", "petCat": "有毒", "petDog": "有毒", "oneLine": "光線普通的角落，也能有一點顏色。", "confidence": "高", "latin": "Aglaonema spp.", "hydro": null, "pair": [{"name": "白鶴芋", "reason": "都耐陰、怕直曬"}, {"name": "黃金葛", "reason": "都能適應低光，等表土乾再澆"}], "img": "img/026ad28b3950.jpg"}, {"name": "多肉小盆", "places": ["窗邊", "書桌", "全日照陽台"], "light": "半日照", "lightNote": "要看種類：石蓮類喜歡充足日照，十二卷類直曬會燙傷，給明亮散射光就好。", "water": "土乾透，葉子微皺再澆。夏天悶熱、梅雨季都要更保守，別積水。", "difficulty": "中", "mistake": "擺在離窗很遠的書桌上，又常常噴水。", "yellowLeaf": "先看基部葉子是不是透明軟爛，那是太濕；下層老葉乾掉通常正常。", "petCat": "資料不足", "petDog": "資料不足", "oneLine": "慢慢長，也慢慢看，忙的時候瞄一眼就好。", "confidence": "中", "latin": "多種混稱", "hydro": null, "pair": [{"name": "虎尾蘭", "reason": "都要乾透再澆"}, {"name": "沙漠玫瑰", "reason": "都怕濕；適合搭配喜歡日照的石蓮類"}], "img": "img/6bccbab42828.jpg"}, {"name": "白鶴芋", "places": ["客廳", "書桌", "窗邊"], "light": "耐陰", "lightNote": "耐陰、怕直曬；想看花，就放亮一點的散射光。", "water": "表土微乾就澆，保持濕潤但不積水。葉子垂下來是提醒，別每次都等到那時候。", "difficulty": "易", "mistake": "看它垂頭就猛澆，其實土還是濕的。", "yellowLeaf": "先摸土是太乾還是太濕；葉尖焦褐則看直曬、缺水或空氣太乾。", "petCat": "有毒", "petDog": "有毒", "oneLine": "口渴會垂頭，喝完水又站起來，很好懂。", "confidence": "高", "latin": "Spathiphyllum spp.", "hydro": null, "pair": [{"name": "粗肋草", "reason": "都耐陰、怕直曬"}, {"name": "合果芋", "reason": "都喜歡散射光和微濕的土"}], "img": "img/cc66e22abb07.jpg"}, {"name": "黃金葛", "places": ["客廳", "書桌", "玄關", "窗邊", "牆面"], "light": "耐陰", "lightNote": "明亮散射光最好，暗處也能撐，但太暗斑紋會退掉。", "water": "表土乾了再澆。夏天長得快，冬天長得慢，水要跟著減。", "difficulty": "易", "mistake": "以為它什麼都行，盆土一直保持濕的。", "yellowLeaf": "先看土是不是太濕；只有最下面的老葉黃，通常是正常汰換。", "petCat": "有毒", "petDog": "有毒", "oneLine": "剪一段插水裡，過陣子又是一盆。", "confidence": "高", "latin": "Epipremnum aureum", "hydro": null, "pair": [{"name": "合果芋", "reason": "都是好養的藤蔓，喜歡散射光"}, {"name": "龜背芋", "reason": "光線和澆水方式相近"}], "img": "img/f8be9432a919.jpg"}, {"name": "合果芋", "places": ["書桌", "客廳", "窗邊", "牆面"], "light": "明亮散射", "lightNote": "耐陰性強，室內燈光下也能長；直曬會讓葉子燙傷、褪色。", "water": "表土乾了就澆，別乾太久。冬天慢一點。", "difficulty": "易", "mistake": "放在直曬的窗邊，葉子很快就白掉。", "yellowLeaf": "先看土的濕度，再看有沒有曬到直射光。", "petCat": "有毒", "petDog": "有毒", "oneLine": "葉子像小箭頭，長大了形狀還會變。", "confidence": "高", "latin": "Syngonium podophyllum", "hydro": null, "pair": [{"name": "黃金葛", "reason": "都是天南星科藤蔓，照顧方式相近"}, {"name": "白鶴芋", "reason": "都喜歡散射光和微濕的土"}], "img": "img/707ff2876970.jpg"}, {"name": "常春藤", "places": ["窗邊", "牆面", "半開放陽台"], "light": "明亮散射", "lightNote": "喜歡明亮涼爽；台灣平地夏天要移到通風陰涼處，冬天可多曬一點。", "water": "表土乾了再澆，盆底要排水好。夏天又熱又濕最危險，寧可略乾。", "difficulty": "難", "mistake": "夏天悶在不通風的地方，還一直澆水。", "yellowLeaf": "先看通風和土濕度，再翻葉背找紅蜘蛛。", "petCat": "有毒", "petDog": "有毒", "oneLine": "冬天最有精神，夏天記得給它吹吹風。", "confidence": "高", "latin": "Hedera helix", "hydro": null, "pair": [{"name": "吊蘭", "reason": "都能吊掛，放明亮通風處"}, {"name": "鹿角蕨", "reason": "都適合掛牆面，需要通風、避開午後直曬；鹿角蕨要濕一點"}], "img": "img/d9c63e515927.jpg"}, {"name": "吊蘭", "places": ["窗邊", "牆面", "書桌", "半開放陽台"], "light": "明亮散射", "lightNote": "明亮、不直曬最穩。斑葉的怕烈日，放陽台要避開下午的太陽。", "water": "表土乾了再澆透。夏天讓它多喝一點，冬天減量。", "difficulty": "易", "mistake": "葉尖一焦就猛澆水。", "yellowLeaf": "先看土是否太濕或曬傷；只有葉尖焦，多半是水質、強風或太乾。", "petCat": "安全", "petDog": "安全", "oneLine": "長出一串小吊蘭，就能剪下來分給朋友。", "confidence": "高", "latin": "Chlorophytum comosum", "hydro": null, "pair": [{"name": "圓葉椒草", "reason": "都喜歡散射光，ASPCA 也都列無毒"}, {"name": "常春藤", "reason": "都能吊掛，喜歡明亮通風"}], "img": "img/b8b0c09a4961.jpg"}, {"name": "斑葉海桐", "places": ["半開放陽台", "全日照陽台"], "light": "全日照", "lightNote": "全日照到半日照都行，耐熱、耐風、耐鹽；搬到更曬的位置要慢慢適應。", "water": "表土乾了再澆透，根最怕積水。夏天陽台風大，要多看幾次。", "difficulty": "易", "mistake": "盆底積水，或枝葉太密不修剪。", "yellowLeaf": "先看排水和根，再翻嫩葉找蚜蟲、介殼蟲。", "petCat": "安全", "petDog": "安全", "oneLine": "葉邊鑲一圈白，陽台看起來就亮了。", "confidence": "高", "latin": "Pittosporum tobira 'Variegata'", "hydro": null, "pair": [{"name": "白水木", "reason": "都是耐風耐鹽的海邊植物"}, {"name": "仙丹花", "reason": "都喜歡日照和排水好的土"}], "img": "img/20f796d7be40.jpg"}, {"name": "白水木", "places": ["全日照陽台", "西曬陽台", "半開放陽台"], "light": "全日照", "lightNote": "海邊植物，要充足日照和通風；不適合長期放室內。", "water": "表土乾了就澆透，排水一定要好。野生的耐旱，但盆栽苗沒那麼耐，夏天要勤看土。", "difficulty": "中", "mistake": "聽說耐旱就很久不澆，或拿來當室內植物。", "yellowLeaf": "先看日照夠不夠，再看土是積水還是乾過頭。", "petCat": "資料不足", "petDog": "資料不足", "oneLine": "葉子有一層銀白絨毛，像把海邊帶回陽台。", "confidence": "中", "latin": "Heliotropium arboreum", "hydro": null, "pair": [{"name": "九重葛", "reason": "都要全日照，也耐鹽、怕積水"}, {"name": "斑葉海桐", "reason": "都是耐風的海邊植物"}], "img": "img/e2f6498990a9.jpg"}, {"name": "斑葉非洲茉莉", "places": ["半開放陽台", "全日照陽台", "窗邊"], "light": "半日照", "lightNote": "全日照到半日照都有人種，室內要放很亮的地方；斑葉品種先從半日照開始。", "water": "表土乾了再澆透，別長期積水。夏天要勤看，冬天減量。", "difficulty": "中", "mistake": "剛買回來就直接放去西曬。", "yellowLeaf": "先看土是否太濕，再看有沒有突然曬到強光。", "petCat": "資料不足", "petDog": "資料不足", "oneLine": "葉子厚亮、斑紋乾淨，放門邊很有精神。", "confidence": "低", "latin": "Fagraea ceilanica", "hydro": null, "pair": [{"name": "斑葉海桐", "reason": "都適合明亮陽台，耐修剪整形"}, {"name": "圓葉竹柏", "reason": "都能放半日照、通風的位置"}], "img": "img/2b2135260ddb.jpg"}, {"name": "迷迭香", "places": ["全日照陽台", "西曬陽台", "窗邊"], "light": "全日照", "lightNote": "需要充足日照和通風，室內很難養得好。", "water": "表土乾了再澆透，土要排水快。台灣夏天濕熱，更要通風、別淋雨；冬天反而好養。", "difficulty": "中", "mistake": "放在廚房裡面當香草盆，又熱又悶。", "yellowLeaf": "先看根部是不是太濕，再看日照和通風夠不夠。", "petCat": "安全", "petDog": "安全", "oneLine": "手輕輕撥一下，整個陽台都香。", "confidence": "高", "latin": "Salvia rosmarinus", "hydro": null, "pair": [{"name": "沙漠玫瑰", "reason": "都要大太陽、排水快的土"}, {"name": "九重葛", "reason": "都喜歡全日照，土乾再澆"}], "img": "img/7c44d40fef14.jpg"}, {"name": "九重葛", "places": ["全日照陽台", "西曬陽台"], "light": "全日照", "lightNote": "越曬花越多；半日照能活，但花會少。", "water": "土乾透，葉子微微軟了再澆透。秋冬乾一點，比較容易開花。", "difficulty": "易", "mistake": "水和肥給太多，只長葉子不開花。", "yellowLeaf": "先看有沒有積水，再看土是不是太鹼、新葉黃而葉脈綠。", "petCat": "資料不足", "petDog": "資料不足", "oneLine": "曬得越兇，開得越熱鬧。", "confidence": "高", "latin": "Bougainvillea spp.", "hydro": null, "pair": [{"name": "馬纓丹", "reason": "都耐熱耐旱，要全日照"}, {"name": "沙漠玫瑰", "reason": "都要大太陽、土乾再澆"}], "img": "img/87070eef59aa.jpg"}, {"name": "藍雪花", "places": ["全日照陽台", "半開放陽台", "西曬陽台"], "light": "全日照", "lightNote": "全日照開花最多，半日照也可以。西曬時水要跟上。", "water": "表土略乾，或葉子開始軟就澆透。夏天很會喝水；冬天休眠，少澆。", "difficulty": "易", "mistake": "夏天西曬還等土乾透才澆。", "yellowLeaf": "先看是不是缺水；冬天落葉、枯枝，多半是休眠。", "petCat": "資料不足", "petDog": "資料不足", "oneLine": "夏天看到一片淡藍色，心裡涼了一點。", "confidence": "高", "latin": "Plumbago auriculata", "hydro": null, "pair": [{"name": "仙丹花", "reason": "都喜歡日照，夏天要補水"}, {"name": "馬纓丹", "reason": "都適合向陽陽台、開花期長；馬纓丹水少一點"}], "img": "img/8ede075afee4.jpg"}, {"name": "馬纓丹", "places": ["全日照陽台", "西曬陽台"], "light": "全日照", "lightNote": "日照要足，耐熱耐西曬；太暗就不太開花。", "water": "盆土乾了再澆透，長穩後很耐旱。盆栽夏天仍要看土。", "difficulty": "易", "mistake": "種在太暗的地方，或任由它長到野外。", "yellowLeaf": "先看日照和排水，再翻葉背找粉蝨、紅蜘蛛。", "petCat": "有毒", "petDog": "有毒", "oneLine": "一朵花好幾種顏色，蝴蝶也喜歡來。", "confidence": "高", "latin": "Lantana camara", "hydro": null, "pair": [{"name": "九重葛", "reason": "都耐熱耐旱，要全日照"}, {"name": "藍雪花", "reason": "都適合向陽陽台；藍雪花要多喝水"}], "img": "img/acb30ce3b128.jpg"}, {"name": "仙丹花", "places": ["全日照陽台", "半開放陽台"], "light": "全日照", "lightNote": "全日照花最多，半日照也能開。", "water": "表土乾了就澆透，別讓它乾太久。夏天是花期，要勤看；冬天減量。", "difficulty": "易", "mistake": "盆太小、土偏鹼，葉子越長越黃。", "yellowLeaf": "新葉黃、葉脈還綠，先想到土偏鹼缺鐵，再看排水。", "petCat": "資料不足", "petDog": "資料不足", "oneLine": "小時候在路邊看過的花，現在種在自己家。", "confidence": "中", "latin": "Ixora chinensis", "hydro": null, "pair": [{"name": "藍雪花", "reason": "都喜歡日照，夏天都要補水"}, {"name": "斑葉海桐", "reason": "都能放向陽處，土要排水好"}], "img": "img/0be001ad2df3.jpg"}, {"name": "沙漠玫瑰", "places": ["全日照陽台", "西曬陽台"], "light": "全日照", "lightNote": "日照不足花就少；放在不淋雨的地方最好。", "water": "土乾透再澆透。冬天落葉休眠，幾乎停水；梅雨季別讓它淋雨。", "difficulty": "中", "mistake": "冬天掉葉以為缺水，拚命澆。", "yellowLeaf": "先捏莖基部是否變軟；冬天落葉多半是休眠。", "petCat": "有毒", "petDog": "有毒", "oneLine": "胖胖的莖存著水，花卻開得很細緻。", "confidence": "高", "latin": "Adenium obesum", "hydro": null, "pair": [{"name": "九重葛", "reason": "都要大太陽、土乾再澆"}, {"name": "迷迭香", "reason": "都要日照和排水快的土"}], "img": "img/b714b5e76e5e.jpg"}, {"name": "圓葉竹柏", "places": ["半開放陽台", "窗邊", "客廳"], "light": "半日照", "lightNote": "全日照到半日照都能種，幼株很耐陰；西曬葉色會變淺。", "water": "表土乾了就澆透，喜歡空氣濕一點，但不要積水。", "difficulty": "易", "mistake": "直接放去西曬，綠葉很快就淡掉。", "yellowLeaf": "先看是不是西曬，再看土有沒有長期過濕。", "petCat": "資料不足", "petDog": "資料不足", "oneLine": "葉子亮亮的，像每天都剛擦過。", "confidence": "中", "latin": "Nageia nagi", "hydro": null, "pair": [{"name": "小豆樹", "reason": "幼株都耐陰，喜歡明亮位置"}, {"name": "斑葉非洲茉莉", "reason": "都適合半日照、通風的陽台"}], "img": "img/f0d29dda342f.jpg"}, {"name": "鹿角蕨", "places": ["牆面", "半開放陽台", "窗邊"], "light": "明亮散射", "lightNote": "喜歡明亮散射光或樹蔭般的光，直曬會讓葉子褪色、出現斑塊。", "water": "摸水苔，表面乾了、板子變輕就澆透，別讓它整塊乾透。夏天勤一點，冬天減少。", "difficulty": "中", "mistake": "只噴葉子，水苔裡面其實是乾的。", "yellowLeaf": "先摸水苔是太濕還是乾透；貼著板子的營養葉變褐色是正常的，別拔。", "petCat": "安全", "petDog": "安全", "oneLine": "掛在牆上，像養了一隻安靜的小鹿。", "confidence": "高", "latin": "Platycerium bifurcatum", "hydro": null, "pair": [{"name": "常春藤", "reason": "都能掛牆面，需要通風、避開午後直曬；常春藤要乾一點"}, {"name": "吊蘭", "reason": "都喜歡明亮散射光，也都能掛起來"}], "img": "img/83f1ed62abc8.jpg"}, {"name": "開運竹", "places": ["玄關", "書桌", "客廳"], "light": "耐陰", "lightNote": "明亮、不直曬的光最好，光線普通的地方也可以。", "water": "水淹過根就好，每週換一次。自來水先放一晚再用。", "difficulty": "易", "mistake": "水加到太高，莖泡久了就爛。", "yellowLeaf": "先摸莖有沒有變軟，再看水是不是太高、太久沒換。", "petCat": "有毒", "petDog": "有毒", "oneLine": "一節一節往上長，安安靜靜站在玄關。", "confidence": "高", "latin": "Dracaena sanderiana", "hydro": ["瓶底放幾顆小石頭，比較站得穩。"], "pair": [{"name": "袖珍椰子", "reason": "都喜歡不直曬的光，一直一散，擺起來好看"}], "img": "img/20fca0feeefd.jpg"}, {"name": "銅錢草", "places": ["窗邊"], "light": "半日照", "lightNote": "喜歡亮，放在最亮的窗邊。光不夠，葉柄會越長越細、東倒西歪。", "water": "根要一直有水，每週換一次。長得快，也喝得快，水少了就補。", "difficulty": "易", "mistake": "放在離窗很遠的地方，光不夠就倒一片。", "yellowLeaf": "先看光夠不夠，再看水是不是變少、變混。老葉黃了，從底部剪掉，新葉會再長。", "petCat": "資料不足", "petDog": "資料不足", "oneLine": "一片一片圓圓的小葉子，像撐開的小傘。", "confidence": "中", "latin": "Hydrocotyle spp.", "hydro": ["找一個寬口的淺碗，讓它慢慢鋪滿。長太多時別倒進水溝或池塘，它很會蔓延。"], "pair": [{"name": "風信子", "reason": "都適合放在亮亮的窗邊"}], "img": "img/c6d7d3a40918.jpg"}, {"name": "袖珍椰子", "places": ["書桌", "客廳"], "light": "耐陰", "lightNote": "明亮、不直曬最好，光線普通的房間也撐得住。避開冷風直吹。", "water": "水碰到根的下半截就好，每週換一次。", "difficulty": "易", "mistake": "把整團根都淹在水裡，根透不到氣。", "yellowLeaf": "先看根有沒有變軟、變黑，再看有沒有吹到冷風或直曬。", "petCat": "安全", "petDog": "安全", "oneLine": "細細的羽毛葉子，桌上像有一小片樹蔭。", "confidence": "中", "latin": "Chamaedorea elegans", "hydro": ["從土裡換過來，要把根上的土洗乾淨。頭幾週掉一兩片老葉，先別緊張。"], "pair": [{"name": "開運竹", "reason": "光線需要差不多，可以放在同一張桌上"}], "img": "img/bd9aa5bc9786.jpg"}, {"name": "風信子", "places": ["窗邊"], "light": "半日照", "lightNote": "長出花芽後，放在亮又涼的窗邊，花會開得比較久。", "water": "水面停在種球底部的下面一點點，只讓根喝水。每週換一次。", "difficulty": "中", "mistake": "水碰到種球，球就爛了。", "yellowLeaf": "花開完，葉子慢慢黃是正常休眠。還沒開花就黃，先看種球有沒有變軟。", "petCat": "有毒", "petDog": "有毒", "oneLine": "一顆球、一瓶水，等一個冬天的香味。", "confidence": "高", "latin": "Hyacinthus orientalis", "hydro": ["種球要先冷過才會開花，買的時候問一下有沒有冷藏過。", "碰種球時戴手套，有些人的皮膚會癢。"], "pair": [{"name": "銅錢草", "reason": "都適合放在亮亮的窗邊"}], "img": "img/74c2ca3c157c.jpg"}];const MK={"cor1": "img/04a0301b91cc.jpg", "cor2": "img/5c755a4d6e60.jpg", "cor3": "img/79d074005ddd.jpg", "pain1": "img/ba51c575e72c.jpg", "pain2": "img/ec669f9fed2a.jpg", "pain3": "img/d7fef4a6cfe1.jpg", "story": "img/c6211b6680c4.jpg"};const OTTER={"hi": "img/c8295241cfe0.webp", "soil": "img/9a8326ee9bb8.webp", "pot": "img/b843e1d62603.webp", "card": "img/676a7f16d4e9.webp"},HERO="img/989f156753c5.jpg",PH={"corner": "img/a2423c52ed65.jpg", "pots": "img/f821664a58ce.jpg", "back": "img/683559582130.jpg"},PLACE={"balcony": "img/36b6d19fd9ef.jpg", "desk": "img/c61a042eb57d.jpg", "dining": "img/6d39e834ee56.jpg", "entry": "img/52ea3c9a692b.jpg", "living": "img/d8a58216e5ea.jpg", "shelf": "img/10f092062e99.jpg", "tiny": "img/910053cf3cef.jpg", "window": "img/1e2807837185.jpg"},TONE={"breath": "img/99bfd125c328.jpg", "guard": "img/1d598096664b.jpg", "morning": "img/54f7cc85352a.jpg", "tiny": "img/af61261510cb.jpg"},GAME={"bg": "img/10db45e06b24.jpg", "can": "img/7a6d930c5ad1.webp", "chair": "img/3eb0457df65b.webp", "s0_1": "img/e25a9285b413.webp", "s0_2": "img/544b78ca2e8a.webp", "s0_3": "img/8be7e56b9231.webp", "s0_4": "img/54b2d837dbbd.webp", "s10_1": "img/0fab4242755b.webp", "s10_2": "img/c4c58b99f032.webp", "s10_3": "img/7740ebe4ff1b.webp", "s10_4": "img/d95b42360e54.webp", "s11_1": "img/902182ea6e8a.webp", "s11_2": "img/a3ee1938eabe.webp", "s11_3": "img/e74bc8d2c65f.webp", "s11_4": "img/588caf8df094.webp", "s12_1": "img/4b38e37f4275.webp", "s12_2": "img/32dbecc63e6d.webp", "s12_3": "img/1cf1097c8a58.webp", "s12_4": "img/a701f2465586.webp", "s1_1": "img/e6c4a85c5ed4.webp", "s1_2": "img/7c07d6d97a4a.webp", "s1_3": "img/e5cc69c9eb91.webp", "s1_4": "img/a4cab475232b.webp", "s2_1": "img/5e6a2c753708.webp", "s2_2": "img/083824756abb.webp", "s2_3": "img/29ed13b6f26d.webp", "s2_4": "img/5e99842ee0d4.webp", "s3_1": "img/690d343cfb9a.webp", "s3_2": "img/4dba4a656fa0.webp", "s3_3": "img/e100c2e7bb75.webp", "s3_4": "img/d22ab5278918.webp", "s4_1": "img/aabf1953d22a.webp", "s4_2": "img/56861d7259bb.webp", "s4_3": "img/6aa52c5bd8f4.webp", "s4_4": "img/b3c429725f21.webp", "s5_1": "img/8e6d599e459e.webp", "s5_2": "img/7faa0e50d93b.webp", "s5_3": "img/8bba0af48ef6.webp", "s5_4": "img/1640f7458bfb.webp", "s6_1": "img/44b9b3fc271a.webp", "s6_2": "img/4593b5ed6eeb.webp", "s6_3": "img/a4b1bc67873f.webp", "s6_4": "img/5eb408b8de02.webp", "s7_1": "img/6d8a5c4efe12.webp", "s7_2": "img/5385b50c07f1.webp", "s7_3": "img/64dff26ac6f0.webp", "s7_4": "img/7870843971ee.webp", "s8_1": "img/6b582ec1400b.webp", "s8_2": "img/23e5abfedf81.webp", "s8_3": "img/fbb107553a3d.webp", "s8_4": "img/ffd07b054dc3.webp", "s9_1": "img/46b1b5915aef.webp", "s9_2": "img/1dace5563d5e.webp", "s9_3": "img/532e8cafb745.webp", "s9_4": "img/f506f0830505.webp", "table": "img/04b1644498cd.webp"},EX={"groups": [["main", "客廳主景型", "讓家有重心", ["龜背芋", "琴葉榕", "小豆樹", "發財樹", "巴西鐵樹"]], ["entry", "玄關祝福型", "回家第一眼更穩", ["金錢樹", "福祿桐", "虎尾蘭", "圓葉椒草"]], ["desk", "桌面陪伴型", "工作很煩時的安靜", ["粗肋草", "孔雀木", "多肉小盆", "白鶴芋"]], ["flow", "層架垂墜型", "讓冷硬線條變柔和", ["黃金葛", "合果芋", "常春藤", "吊蘭", "鹿角蕨"]], ["sun", "陽台光感型", "接住風、光與外面的衝感", ["斑葉海桐", "白水木", "斑葉非洲茉莉", "迷迭香", "九重葛", "藍雪花", "馬纓丹", "仙丹花", "沙漠玫瑰", "圓葉竹柏"]], ["water", "水耕清爽型", "一瓶水，看得見根", ["開運竹", "銅錢草", "袖珍椰子", "風信子"]]], "who": {"龜背芋": ["想讓客廳有存在感的人", "大葉撐住空間，像家裡有一個會呼吸的主角。", "開展人緣、帶動人氣流動，讓客廳氣場打開。"], "琴葉榕": ["有明亮窗邊、願意觀察葉況的人", "高挑、有氣質，讓客廳像生活雜誌但不冷。", "向上生長、提升氣勢，有事業成長的意思。"], "小豆樹": ["喜歡柔軟樹形與自然感的人", "讓角落有樹的感覺，溫柔但有骨架。", "柔和生長，帶來貴人與陪伴。"], "發財樹": ["想要穩定主景的人", "穩住客廳，也有慢慢累積的祝福感。", "招財納氣、穩穩累積，放玄關或客廳迎好運。"], "金錢樹": ["忙碌、常忘記澆水的人", "圓厚葉片像把入口穩住，不是招金感，是累積感。", "聚財、守財、耐久穩定。"], "福祿桐": ["想讓玄關更圓潤、有福氣的人", "讓進門第一眼更圓滿、更有人味。", "福氣圓滿、家庭和樂。"], "虎尾蘭": ["新手、想要俐落線條的人", "乾淨、挺直，適合需要秩序感的入口。", "守護、擋煞、建立界線。"], "圓葉椒草": ["小玄關、小櫃面與租屋族", "小小一盆，也能讓入口有柔和表情。", "圓融、和氣、小空間聚氣。"], "孔雀木": ["喜歡細緻葉形的人", "像一個安靜的陪伴，不吵也不搶畫面。", "整理思緒、提升專注，也有貴人扶持。"], "粗肋草": ["新手，想在室內多一點顏色的人", "用斑紋和顏色讓小角落有層次。", "活絡陰角，讓室內多一點好氣色。"], "多肉小盆": ["窗邊光線足、照顧頻率低的人", "小小的生命感，適合慢慢觀察。", "穩定累積、守住小確幸。"], "白鶴芋": ["想要一點花感、空間柔和的人", "白色花苞讓角落安靜、乾淨、有呼吸。", "平衡、安定情緒，讓空間更清爽。"], "黃金葛": ["新手，喜歡層架、水耕與垂墜感的人", "讓綠意沿著層架流動，冷硬線條變柔。", "生生不息、延展好運。"], "合果芋": ["想要葉色變化、又不想太難照顧的人", "有一點活潑，讓家不只是米色和木頭。", "方向明確、關係圓融。"], "常春藤": ["喜歡垂墜、歐式窗邊感的人", "讓牆邊和層架長出時間感。", "長久、延續、關係連結。"], "吊蘭": ["想要輕盈線條、窗邊明亮的人", "像一串會呼吸的線條，讓空間變輕。", "子株繁生，家庭生生不息。"], "斑葉海桐": ["想替陽台前段加一道柔和屏障的人", "葉緣帶亮、枝葉較密，接住視線與風。", "擋風、屏障、提亮外氣。"], "白水木": ["陽台有日照也通風的人", "微微歪斜的枝幹，像陽台裡一棵有風的樹。", "安定、清涼，化解外在的衝感。"], "斑葉非洲茉莉": ["想讓半開放陽台整齊又明亮的人", "圓密樹冠與黃綠斑葉，讓角落清爽、有景觀感。", "提亮、穩定、整理陽台氣場。"], "迷迭香": ["有陽光，喜歡香氣與料理的人", "一點香氣，讓陽台和餐桌有了連結。", "提神、守護日常，有清醒的生活味。"], "九重葛": ["陽台很曬、想要滿滿花色的人", "一整片花色靠在欄杆上，遠遠就知道到家了。"], "藍雪花": ["想讓夏天的陽台清涼一點的人", "淡藍色的小花一團一團，像把天空留在陽台。"], "馬纓丹": ["陽台日照足，喜歡蝴蝶來作客的人", "一朵花裡好幾種顏色，陽台就熱鬧了。"], "仙丹花": ["懷念小時候路邊那叢紅花的人", "熟悉的紅花，把小時候的路邊帶回家。"], "沙漠玫瑰": ["陽台很曬，又常忘記澆水的人", "胖胖的莖、細緻的花，有自己的個性。"], "圓葉竹柏": ["有半日照陽台，喜歡乾淨葉色的人", "葉子亮亮的，讓陽台看起來很整齊。"], "巴西鐵樹": ["想讓客廳有高度、又不佔地面的人", "一根直直的木幹，頂上散開一把長葉子，角落就有了高度。"], "鹿角蕨": ["牆面空空的，喜歡特別造型的人", "掛起來像一件會長大的作品。"], "開運竹": ["想在玄關或書桌放一點綠，又不想碰土的人", "一節一節往上，像日子一步一步走。", "節節高升、平安順利。"], "銅錢草": ["有明亮窗邊，喜歡圓圓小葉子的人", "一碗圓葉子，讓窗邊有了水邊的感覺。", "圓葉像銅錢，有聚財的意思。"], "袖珍椰子": ["家裡有貓狗，或房間光線普通的人", "細細的影子落在桌上，工作時抬頭就看得到。"], "風信子": ["想在冬天等一朵花的人", "看著根往下長、花往上開，整個房間都有香味。"]}};
+</script><script>
+const $=s=>document.querySelector(s),app=$('#app');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const P=Object.fromEntries(DATA.map(p=>[p.name,p]));
+const LOW=['金錢樹','虎尾蘭','多肉小盆','沙漠玫瑰','九重葛','馬纓丹'],HIGH=['白鶴芋','藍雪花','仙丹花','小豆樹','圓葉竹柏','鹿角蕨'];
+const KEY='zjp-site-v1';let mem=null;
+function load(){if(mem)return mem;try{mem=JSON.parse(localStorage.getItem(KEY))}catch(e){}if(!mem||!mem.mine)mem={mine:[]};return mem}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(mem))}catch(e){}badge()}
+let ans={},chosen='';
+const Q=[
+{k:'place',t:'植物要放在哪裡？',s:'先想好一個角落就好。',o:[['win','室內，窗邊亮亮的','白天不開燈也看得清楚'],['dim','室內，離窗戶比較遠','白天也有點暗'],['half','陽台，有光但曬不久','一天曬到幾個小時'],['west','陽台，下午很曬','西曬，或整天大太陽']]},
+{k:'pet',t:'家裡有誰會好奇咬一口？',s:'有些植物對貓狗有毒，先避開。',o:[['cat','有貓',''],['dog','有狗',''],['both','貓狗都有',''],['no','都沒有','']]},
+{k:'care',t:'你多久會有空看它一眼？',s:'照真實的生活選，不用選最好的。',o:[['often','幾乎每天','順手就會看看它'],['week','一週一兩次','週末比較有空'],['forget','常常忘記','忙起來就想不到']]}];
+function fitPlace(p,v){
+ if(v==='dim')return p.light==='耐陰'?4:0;
+ if(v==='win'){if(p.light==='全日照'||!p.places.some(x=>['窗邊','客廳','書桌'].includes(x)))return 0;return p.light==='明亮散射'?4:p.light==='半日照'?(p.places.includes('窗邊')?3:0):2}
+ if(v==='half')return p.places.includes('半開放陽台')?(p.light==='耐陰'?0:p.light==='全日照'?3:4):0;
+ return p.places.includes('西曬陽台')?4:0}
+function petOK(p,v){return v==='no'||((v==='dog'||p.petCat==='安全')&&(v==='cat'||p.petDog==='安全')&&p.name!=='發財樹')}
+function match(a){return DATA.map((p,i)=>{let s=fitPlace(p,a.place);if(!s||p.name==='風信子'||!petOK(p,a.pet))return null;
+ if(a.care==='forget'){if(HIGH.includes(p.name)||p.hydro)return null;s+=LOW.includes(p.name)?3:0}
+ if(a.care==='week'&&HIGH.includes(p.name))s-=2;
+ s+=p.difficulty==='易'?2:p.difficulty==='難'?-2:0;if(p.confidence==='低')s-=2;
+ return{p,s:s-i/100}}).filter(Boolean).sort((x,y)=>y.s-x.s).map(x=>x.p)}
+function petLine(p){const c=p.petCat;if(p.name==='發財樹')return['warn','對貓狗是否安全，資料來源說法不同，先別讓牠們咬'];
+ if(c==='安全'&&p.petDog==='安全')return['','資料列為對貓狗無毒，但還是別讓牠們吃葉子'];
+ if(c==='有毒'||p.petDog==='有毒')return['warn','對貓狗有毒，也別讓小孩放進嘴裡'];return['warn','對貓狗是否安全，目前資料不足']}
+const petTag=p=>{const l=petLine(p);return l[0]?(l[1].startsWith('對貓狗有毒')?['bad','對貓狗有毒']:['unk','貓狗：資料不足']):['safe','貓狗無毒']};
+const petRank=p=>({safe:0,unk:1,bad:2})[petTag(p)[0]];
+function why(p,a){const L={win:'你放在窗邊，它喜歡亮一點的地方',dim:'角落光線比較少，它比多數植物耐得住',half:'你的陽台有光但不會曬太久，它適合這種位置',west:'下午的大太陽，它撐得住'}[a.place];
+ const pl=a.place==='win'&&p.light==='耐陰'?'窗邊的柔和光線它很舒服，別讓太陽直曬':L;
+ const c={often:'你常常會看它，有狀況能早點發現',week:HIGH.includes(p.name)?'它比較需要喝水，每次看到它都摸一下土':'一週看一兩次，記得先摸土再決定澆不澆',forget:LOW.includes(p.name)?'它耐旱，偶爾忘記也沒關係':'它沒有特別耐旱，建議設個每週提醒'}[a.care],cw=p.hydro?{often:'你常常會看它，水混了馬上就知道',week:'每週換一次水，剛好是你的節奏',forget:'它養在水裡，每週要換水，建議設個提醒'}[a.care]:c;return[['',pl],['',cw],petLine(p)]}
+let curTab='';function show(h,tab){const t=$('.toast');if(t)t.remove();app.innerHTML=h;scrollTo(0,0);if(tab!==undefined)curTab=tab;['nC','nP','nF','nB','nM'].forEach(i=>{const e=$('#'+i),o=i===curTab;e.classList.toggle('on',o);o?e.setAttribute('aria-current','page'):e.removeAttribute('aria-current')})}
+const on=(s,f)=>app.querySelectorAll(s).forEach(e=>e.onclick=()=>f(e));
+const OT=(c,k='hi',alt='')=>`<img class="ot ${c}" src="${OTTER[k]}" alt="${alt}">`;
+const DIR=[['東向','光線溫和，適合需要明亮但不曝曬的植物。'],['南向','日照充足，適合喜光的植物。'],['西向','午後曝曬強，要選耐熱、耐曬的植物，盆土也要排水好。'],['北向','光線較弱，適合耐陰、喜歡散射光的植物。']];
+const tile=p=>{const t=petTag(p);return `<button data-n="${p.name}"><img loading="lazy" src="${p.img}" alt=""><b>${p.name}</b><small>${p.light==='耐陰'?'耐得住暗':p.light==='明亮散射'?'明亮，不直曬':p.light}</small><em class="pt ${t[0]}">${t[1]}</em></button>`};
+/* 返回：站內有上一頁就退回，沒有才用預設 */
+const backBtn=(t,pos)=>`<button class="link back${pos?' top':''}" id="${pos?'bk':'bk2'}">← ${t}</button>`;
+const goBack=f=>{if(history.state&&history.state.i>0)history.back();else f()};
+const bindBack=f=>{['#bk','#bk2'].forEach(s=>{const b=$(s);if(b)b.onclick=()=>goBack(f)})};
+function toast(t,a,f,c){const o=$('.toast');if(o)o.remove();const d=document.createElement('div');d.className='toast'+(c?' '+c:'');d.setAttribute('role','status');d.innerHTML=`<span>${t}</span>${a?`<button>${a}</button>`:''}`;document.body.append(d);if(a)d.querySelector('button').onclick=()=>{d.remove();f()};clearTimeout(toast.t);toast.t=setTimeout(()=>d.remove(),4500)}
+function keepS(){try{sessionStorage.setItem('zjp-s',JSON.stringify({ans,pf,fpet,feasy,pg5,fpl,F,chosen,tone}))}catch(e){}}
+function loadS(){try{const s=JSON.parse(sessionStorage.getItem('zjp-s'));if(s){({ans,pf,fpet,feasy,pg5,fpl,F,chosen,tone}=s);F=F||{p:'',s:-1,t:'',i:-1}}}catch(e){}}
+function collect(p){const d=load();if(!d.mine.includes(p.name)){d.mine.push(p.name);save();toast(`已收藏${p.name}`,'去「我的」看看',()=>mine())}else toast('已經在「我的」裡','去看看',()=>mine())}
+function badge(){const n=load().mine.length,e=$('#nM');if(e)e.innerHTML=`我的${n?`<i>${n}</i>`:''}`}
+const IM=(s,a='',c='')=>`<img loading="lazy" class="${c}" src="${s}" alt="${a}">`;
+function home(){ans={};keepS();
+const pains=[['pain1','買回來沒多久，葉子就黃了','多半不是你不用心，是光線和澆水沒對上。'],['pain2','抱回家，卻不知道放哪裡','同一盆植物，放對角落，整個家的感覺就不一樣。'],['pain3','花市好多植物，越看越不會挑','先知道家裡的條件，能選的就會一下子變清楚。']];
+const steps=[['拍一張角落','拍下想放植物的地方，說說光線、有沒有貓狗、多久能澆一次水。'],['幫你配好','依你家的條件挑植物、盆器和擺法，也告訴你為什麼這樣配。'],['花店幫你備好','由合作的在地花店準備，你只要把它帶回家。'],['第一週陪你養','帶回家的前七天，慢慢每天提醒你一件小事。']];
+const cors=[['cor1','下班後的書桌',['粗肋草','黃金葛'],'桌上一盆不用常顧的，層架垂一點綠。工作很煩的時候，抬頭就看得到。'],['cor2','下午很曬的西曬陽台',['九重葛','馬纓丹','斑葉海桐'],'選喜歡太陽、耐得住風的，夏天的花會一直開。'],['cor3','有貓的客廳',['袖珍椰子','吊蘭'],'挑貓狗無毒的植物，牠在旁邊睡午覺，你也放心。']];
+show(`<div class="home compact-home">
+<div class="hero" aria-hidden="true"></div><div class="lead">
+<div class="wel">${OT("","hi","")}<p>嗨，我是慢慢。</p></div>
+<h1 class="mk-h1"><span>不是你不會養，</span><span>是一開始沒人幫你選對。</span></h1><p class="sub">看看你家的光、空間和生活節奏，幫你配一盆養得住的植物。</p>
+<button class="cta" id="go">幫我配一盆</button>
+<button class="link" id="q0">還沒準備好？先回答 3 題配配看 →</button></div></div>
+<section class="mk mk-pain"><h2>你是不是也這樣？</h2><div class="mk-row">${pains.map(p=>`<figure>${IM(MK[p[0]],p[1])}<figcaption><b>${p[1]}</b><span>${p[2]}</span></figcaption></figure>`).join('')}</div></section>
+<section class="mk mk-story"><div class="mk-two">${IM(MK.story,'手繪的清晨陽台，一個人背對畫面，輕輕看著九重葛的新花，旁邊有粗肋草、合果芋和一杯茶','mk-img')}<div><p class="mk-k">陽台主人的故事</p><h2>她也是從養不好開始的</h2><p>工作很累的那幾年，買了新家，想著該有一點綠色，就去逛了花市。</p><p>後來每天早上，她會先到陽台看看：今天有沒有開花，有沒有冒出新芽。植物沒有突然改變生活，只是讓每一天，有一個安靜的開始。</p><p>也有沒留住的。一盆玉堂春，花苞一個接一個掉，一朵都沒開。所以她知道，一開始選對有多重要。</p><button class="link" id="story">讀完整的故事 →</button></div></div></section>
+<section class="mk mk-how"><h2>植覺配怎麼幫你</h2><ol>${steps.map((x,i)=>`<li><em>${i+1}</em><b>${x[0]}</b><span>${x[1]}</span></li>`).join('')}</ol></section>
+<section class="mk mk-cor"><h2>配好的樣子</h2><p class="mk-sub">三個常見的角落，三種不同的配法。</p><div class="mk-row">${cors.map(c=>`<article>${IM(MK[c[0]],c[1])}<div><b>${c[1]}</b><p>${c[3]}</p><div class="mk-tags">${c[2].map(n=>`<button data-n="${n}">${n}</button>`).join('')}</div></div></article>`).join('')}</div></section>
+<section class="mk mk-try"><div>${OT("","pot","")}<div><h2>還沒準備好拍照？</h2><p>先回答 3 題，看看哪一盆適合你。也可以先翻一張牌，或看看葉子怪怪的是怎麼了。</p><div class="mk-btns"><button class="cta" id="q1">先配配看</button><button class="ghost" id="fl0">翻一張牌</button><button class="ghost" id="sk0">葉子怪怪的？</button></div></div></div></section>
+<section class="mk mk-end">${OT("","card","")}<h2>拍一張你家的角落給我們</h2><p>告訴我們那裡的光線和你的生活，我們幫你配出養得住的那一盆。</p><button class="cta" id="go2">幫我看看這個角落</button></section>`,'nC');
+$('.hero').style.backgroundImage=`url(${HERO})`;
+const consult=()=>postcard('','幫我看看這個角落');
+$('#go').onclick=consult;$('#go2').onclick=consult;$('#q0').onclick=()=>ask(0);$('#q1').onclick=()=>ask(0);
+$('#fl0').onclick=()=>flip();$('#sk0').onclick=()=>sick();$('#story').onclick=()=>story();
+on('.mk-tags button',e=>card(P[e.dataset.n]))}
+function story(){show(`<div class="pad wide">${backBtn('返回','top')}<section class="sec"><div class="two"><div><h2>工作很煩，<br>植物很安靜</h2><p>買了新家，想著該有一點綠色，就去逛了花市。後來，逛花市變成紓壓的方式；有一天，忽然叫得出它們的名字了。</p><p>每天早上先去澆水，看看今天開了哪朵小花，掉了哪片葉子。它不是突然改變生活，只是每天安靜地長一點，讓家慢慢有了回應。</p><p class="cap">陽台主人的故事</p></div>${IM(PH.corner,'手繪的家中一角，木櫃上擺著巴西鐵樹、粗肋草和合果芋，牆上掛著鯨魚尾巴的畫','ph')}</div><button class="lostbar" id="sick"><span><b>也有沒留住的</b>一盆玉堂春，花苞一個接一個掉。現在會先看葉子，再摸摸土。<u>植物怪怪的？照著檢查</u></span><em aria-hidden="true">→</em></button></section>
+</div>`,'');bindBack(()=>home());$('#sick').onclick=()=>sick()}
+function hydro(){const l=GR.find(g=>g[0]==='water')[3].map(n=>P[n]);show(`<div class="pad wide">${backBtn('返回','top')}<p class="tag">水耕清爽型</p><h1 class="h1">一瓶水，<br>看得見根慢慢長</h1><p class="one">不用土，桌面乾乾淨淨。每天看一眼，就知道它又長了一點。</p><div class="grid">${l.map(tile).join('')}</div><h3>怎麼開始</h3><ol class="wl"><li><span><b>挑一盆，把根洗乾淨</b>花市常有已經養在水裡的，帶回家換上清水就好。從土裡換過來的，要把根上的土輕輕洗掉。</span></li><li><span><b>水只碰到根</b>葉子和莖留在水面上，泡在水裡容易爛。風信子的水，要停在種球下面一點點。</span></li><li><span><b>每週換水，順手洗瓶子</b>瓶子內側也刷一刷，不讓蚊子有機會留下來。水變混了就提早換。</span></li><li><span><b>放在亮的地方，別直曬</b>太陽直曬，瓶裡的水會變熱，也容易長綠綠的藻。</span></li><li><span><b>長久養，要一點點養分</b>清水裡養分很少。根長好以後，偶爾加一點很淡的液肥。風信子靠種球自己的養分，不用加。</span></li></ol><p class="note">根變軟、變黑、有味道，就剪掉壞的根，瓶子洗乾淨，換新的水。</p><p class="note warnbox">家裡有貓狗，先選袖珍椰子，資料列為對貓狗無毒。開運竹和風信子有毒，銅錢草資料不足，瓶子裡的水也別讓牠們喝。</p></div>`,curTab?undefined:'nP');on('.grid button',e=>card(P[e.dataset.n]));bindBack(()=>{clearF();plants()})}
+const GR=EX.groups,WHO=EX.who;let pg5='';
+const FOUR=[['光線','直射光、散射光、半陰，決定植物能不能健康留下。先看中午那裡亮不亮，再看太陽會不會直接曬進來。'],['風','陽台、窗邊、高樓層，風的強弱會改變選擇。風大的地方土乾得快，盆子也要夠穩。'],['方位','同樣是陽台，朝東溫和、朝西很曬。先看方向，再選植物。'],['生活習慣','多久澆一次水、會不會常出門、想療癒還是想遮擋，都會影響你適合哪一盆。']];
+const dirs=()=>`<div class="dirs">${DIR.map(d=>`<div><b>${d[0]}</b><p>${d[1]}</p></div>`).join('')}</div>`;
+const PL=[{k:'living',n:'客廳',s:'家的核心',f:['客廳'],t:'一盆大一點的植物會替客廳撐出重心，讓空間不只是家具的集合。'},{k:'entry',n:'玄關',s:'回家第一眼',f:['玄關'],t:'玄關要接住回家的人，不需要熱鬧，但要讓第一眼安定下來。'},{k:'desk',n:'書桌',s:'小空間，不干擾',f:['書桌'],t:'工作很煩時，旁邊有一點安靜的綠，就像有東西陪你慢下來。'},{k:'dining',n:'餐桌',s:'每天都會坐下來',l:['圓葉椒草','孔雀木','吊蘭','袖珍椰子'],t:'一束花或一小盆綠，會讓吃飯和聊天，多一點被好好對待的感覺。',x:'餐桌離窗戶遠的話，讓植物輪流回窗邊休息。想放花，剪一枝插瓶就很好。'},{k:'window',n:'窗邊',s:'接住光',f:['窗邊'],t:'窗邊不是有光就好，植物要能接住光，也不能被光傷到。'},{k:'shelf',n:'層架、牆面',s:'冷硬線條變柔和',f:['牆面'],t:'垂下來的葉子，能讓櫃面不再只是機器和線條。'},{k:'tiny',n:'小造景',s:'家的小表情',l:['多肉小盆','圓葉椒草','粗肋草','合果芋'],t:'小盆栽、小動物、一幅畫和一點光，可以一起變成家的表情。',x:'先放一盆主角，再加一個你喜歡的小物。盆子一大一小、一高一低，畫面就會活起來。多肉需要的光比較多，要留給最亮的位置。'},{k:'balcony',n:'陽台',s:'風與光',f:['半開放陽台','全日照陽台','西曬陽台'],t:'陽台的植物要承受風、光與溫度變化。選對了，才真的能長久留下來。'}];
+const inPl=x=>(x.l?x.l.map(n=>P[n]):DATA.filter(p=>p.places.some(y=>x.f.includes(y)))).slice().sort((a,b)=>petRank(a)-petRank(b));
+function place(k){const x=PL.find(y=>y.k===k);if(!x)return plants();const l=inPl(x);show(`<img class="photo wideimg" src="${PLACE[k]}" alt=""><div class="pad wide">${backBtn('返回','top')}<p class="tag">${x.s}</p><h1 class="h1">${x.n}</h1><p class="one">${x.t}</p>${x.x?`<p class="note">${x.x}</p>`:''}${k==='balcony'?'<h3>先看陽台朝哪裡</h3>'+dirs():''}<h3>可以放在這裡的植物・${l.length} 種</h3><p class="cap">對貓狗無毒的排在前面。</p><div class="grid">${l.map(tile).join('')}</div></div>`,'nP');on('.grid button',e=>card(P[e.dataset.n]));bindBack(()=>plants())}
+const LT={all:'全部',win:'室內窗邊',dim:'室內偏暗',half:'陽台，曬不久',west:'陽台，下午很曬'};let pf='all',fpet=false,feasy=false,fpl='';
+const clearF=()=>{pf='all';fpet=false;feasy=false;pg5='';fpl='';keepS()};
+function plants(jump){keepS();const px=fpl&&PL.find(x=>x.k===fpl),inP=px?inPl(px).map(p=>p.name):null,hit=p=>(pf==='all'||fitPlace(p,pf)>0)&&(!fpet||petOK(p,'both'))&&(!feasy||LOW.includes(p.name))&&(!inP||inP.includes(p.name));
+const cond=[px&&px.n,pg5&&GR.find(g=>g[0]===pg5)[1],pf!=='all'&&LT[pf],fpet&&'貓狗無毒',feasy&&'常忘記澆水'].filter(Boolean);
+const gs=GR.filter(g=>!pg5||g[0]===pg5).map(g=>[g,g[3].map(n=>P[n]).filter(hit)]).filter(g=>g[1].length),flat=gs.flatMap(g=>g[1]).sort((a,b)=>petRank(a)-petRank(b)),n=flat.length;
+const moreFilters=matchMedia('(min-width:900px)').matches||$('.filters details')?.open||pf!=='all'||!!pg5;
+const row=(c,lab,items)=>`<div class="frow"><span class="fl">${lab}</span><div class="chips row" data-c="${c}">${items}</div></div>`;
+show(`<div class="pad wide"><div class="ttl"><h1 class="h1">找植物</h1><button class="link" id="sick">植物怪怪的？</button></div><div class="filters"><div class="filter-status" ${cond.length?'':'hidden'}><span role="status">${n} 種植物</span>${cond.length?(n?'<button class="link" id="view-res">查看結果 ↓</button>':'<button class="link" id="clear-top">清除條件</button>'):''}</div>${row('p','位置',[['','全部'],...PL.map(x=>[x.k,x.n])].map(x=>`<button aria-pressed="${x[0]===fpl}" data-k="${x[0]}">${x[1]}</button>`).join(''))}<details class="extra-filters" ${moreFilters?'open':''}><summary>類型與光線</summary>${row('g','想要的感覺',[['','全部'],...GR].map(g=>`<button aria-pressed="${g[0]===pg5}" data-k="${g[0]}">${g[1]}</button>`).join(''))}${row('f','光線',Object.entries(LT).map(([k,v])=>`<button aria-pressed="${k===pf}" data-k="${k}">${v}</button>`).join(''))}</details>${row('t','其他',`<button aria-pressed="${fpet}" data-k="pet">🐾 貓狗無毒</button><button aria-pressed="${feasy}" data-k="easy">💧 常忘記澆水</button>`)}</div><div id="res" class="resbar" aria-live="polite"><b>${n} 種</b><span>${cond.length?cond.join('・'):'全部植物'}</span>${cond.length?'<button class="link" id="clr">清除條件</button>':''}</div>${!n?'<div class="note">這個組合沒有適合的植物。<button class="link" id="clr2">清除條件，看全部</button></div>':cond.length?`<div class="grid">${flat.map(tile).join('')}</div>${pg5==='water'?'<button class="link" id="hy">水耕怎麼開始 →</button>':''}`:gs.map(([g,l])=>`<h3 class="gh3">${g[1]}<small>${g[2]}</small></h3>${g[0]==='water'?'<button class="link" id="hy">水耕怎麼開始 →</button>':''}<div class="grid">${l.map(tile).join('')}</div>`).join('')}${px?`<p class="note">${px.t}${px.x?'<br>'+px.x:''}</p>`:''}<details class="more"><summary>選植物前，先看這四件事</summary><div class="four">${FOUR.map(x=>`<div><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join('')}</div>${dirs()}</details></div>`,'nP');
+if($('#hy'))$('#hy').onclick=()=>hydro();$('#sick').onclick=()=>sick();
+const re=f=>e=>{const row=e.closest('[data-c]'),{c}=row.dataset,k=e.dataset.k,y=scrollY,x=row.scrollLeft;f(k);plants();scrollTo(0,y);const next=$(`[data-c="${c}"]`);next.scrollLeft=x;[...next.children].find(b=>b.dataset.k===k)?.focus({preventScroll:true})};
+if($('#view-res'))$('#view-res').onclick=()=>{$('#res').tabIndex=-1;$('#res').focus({preventScroll:true});$('#res').scrollIntoView({block:'start'})};
+on('[data-c=p] button',re(k=>fpl=k));on('[data-c=g] button',re(k=>pg5=k));on('[data-c=f] button',re(k=>pf=k));on('[data-c=t] button',re(k=>k==='pet'?fpet=!fpet:feasy=!feasy));
+['#clr','#clr2','#clear-top'].forEach(s=>{if($(s))$(s).onclick=()=>{clearF();plants()}});on('.grid button',e=>card(P[e.dataset.n]));if(jump)revealResults()}
+function revealResults(){requestAnimationFrame(()=>{const r=$('#res');if(!r)return;const target=matchMedia('(min-width:900px)').matches?$('.filters .frow:last-child'):r;target?.scrollIntoView({block:'start',behavior:'instant'})})}
+const fq=()=>{const q=[fpl&&'p='+fpl,pg5&&'g='+pg5,pf!=='all'&&'f='+pf,(fpet||feasy)&&'t='+[fpet&&'pet',feasy&&'easy'].filter(Boolean).join(',')].filter(Boolean);return q.length?'?'+q.join('&'):''};
+function readFq(s){const u=new URLSearchParams(s||'');fpl=PL.some(x=>x.k===u.get('p'))?u.get('p'):'';pg5=GR.some(g=>g[0]===u.get('g'))?u.get('g'):'';pf=LT[u.get('f')]&&u.get('f')!=='all'?u.get('f'):'all';const t=(u.get('t')||'').split(',');fpet=t.includes('pet');feasy=t.includes('easy')}
+const FP=[['entry','玄關','回家第一眼先穩下來'],['desk','書桌','工作很煩時有一點安靜'],['living','客廳','讓家的中心長出主角'],['window','窗邊','把光留在一個位置'],['balcony','陽台','讓風和外面的衝感變柔和'],['tiny','小造景','養一個會想靠近的小世界']];
+const FS=[['安定','穩住心和家的入口','選圓葉、厚葉或樹形穩的植物，先把心穩住。'],['放鬆','讓視線停下來','植物不要太搶戲，線條安靜，讓煩躁慢慢退開。'],['提亮','讓角落多一點光','用斑葉或淺色盆器，讓角落多一點亮度。'],['好運','從進門開始有祝福感','放在每天會看見的位置，當成給自己的祝福。'],['陪伴','不吵，但一直在','選能每天觀察變化的植物，不吵，但一直在。'],['活起來','把冷硬處變成生活','用垂墜、斑葉或小造景，讓角落重新有表情。']];
+const FM={entry:['虎尾蘭,金錢樹','福祿桐,圓葉椒草','粗肋草,圓葉椒草','金錢樹,福祿桐','圓葉椒草,福祿桐','粗肋草,虎尾蘭'],desk:['孔雀木,粗肋草','白鶴芋,孔雀木','合果芋,粗肋草','粗肋草,圓葉椒草','圓葉椒草,孔雀木','合果芋,黃金葛'],living:['巴西鐵樹,龜背芋','小豆樹,白鶴芋','琴葉榕,巴西鐵樹','發財樹,金錢樹','小豆樹,龜背芋','龜背芋,琴葉榕'],window:['孔雀木,粗肋草','吊蘭,孔雀木','合果芋,黃金葛','黃金葛,合果芋','吊蘭,圓葉椒草','常春藤,黃金葛'],balcony:['斑葉海桐,白水木','藍雪花,迷迭香','斑葉非洲茉莉,斑葉海桐','九重葛,仙丹花','迷迭香,藍雪花','九重葛,馬纓丹'],tiny:['圓葉椒草,多肉小盆','圓葉椒草,吊蘭','粗肋草,合果芋','多肉小盆,圓葉椒草','多肉小盆,合果芋','合果芋,粗肋草']};
+let F={p:'',s:-1,t:'',i:-1};
+function flip(keep){if(!keep||!FM[F.p])F={p:'',s:-1,t:'',i:-1};keepS();const r=!!F.p&&F.s>=0,opened=r&&F.t&&F.i>=0;
+show(`<div class="pad wide"><h1 class="h1">選一個角落，<br>翻一張植物牌</h1><ol class="fst"><li class="${F.p?'ok':''}">選角落</li><li class="${F.s>=0?'ok':''}">選需要</li><li class="${opened?'ok':''}">翻一張牌</li></ol><h3>1　想先改變哪個角落？</h3><div class="fp">${FP.map(x=>`<button data-k="${x[0]}" aria-pressed="${F.p===x[0]}">${IM(PLACE[x[0]])}<b>${x[1]}</b></button>`).join('')}</div><h3>2　你現在最需要什麼？</h3><div class="fs">${FS.map((x,i)=>`<button data-i="${i}" aria-pressed="${F.s===i}"><b>${x[0]}</b><span>${x[1]}</span></button>`).join('')}</div><h3 id="dk" tabindex="-1">3　翻一張牌</h3><p id="dh">${r?'憑感覺選一張。':'先選好角落和需要，牌就會亮起來。'}</p><div class="deck">${[0,1,2,3].map(i=>`<button ${r?'':'disabled'} data-i="${i}" aria-label="第 ${i+1} 張牌" class="${opened?(i===F.i?'open':'off'):''}"><span class="in"><span class="bk"><img src="${PH.back}" alt=""></span><span class="fr">${opened&&i===F.i?`<img src="${TONE[F.t]}" alt=""><em>${TN[F.t][0]}</em>`:''}</span></span></button>`).join('')}</div><div id="out" aria-live="polite"></div></div>`,'nF');
+let ks=Object.keys(TN).sort(()=>Math.random()-.5);
+const upd=()=>{const now=!!F.p&&F.s>=0;F.t='';F.i=-1;keepS();app.querySelectorAll('.fp button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===F.p));app.querySelectorAll('.fs button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===F.s));app.querySelectorAll('.fst li').forEach((l,i)=>l.classList.toggle('ok',[!!F.p,F.s>=0,false][i]));app.querySelectorAll('.deck button').forEach(b=>{b.disabled=!now;b.className='';b.querySelector('.fr').innerHTML=''});$('#out').innerHTML='';$('#dh').textContent=now?'憑感覺選一張。':'先選好角落和需要，牌就會亮起來。';ks=Object.keys(TN).sort(()=>Math.random()-.5);
+ if(now){const d=$('.deck');d.classList.remove('wig');void d.offsetWidth;d.classList.add('wig');if(!flip._r){const step=$('#dk');step.focus({preventScroll:true});step.scrollIntoView({behavior:RM()?'auto':'smooth',block:'start'})}}flip._r=now};flip._r=r;
+on('.fp button',e=>{F.p=e.dataset.k;upd()});on('.fs button',e=>{F.s=+e.dataset.i;upd()});
+on('.deck button',e=>{if($('.deck .open'))return;F.i=+e.dataset.i;const k=ks[F.i];F.t=k;keepS();e.querySelector('.fr').innerHTML=`<img src="${TONE[k]}" alt=""><em>${TN[k][0]}</em>`;e.classList.add('open');app.querySelectorAll('.deck button').forEach(b=>b!==e&&b.classList.add('off'));app.querySelectorAll('.fst li')[2].classList.add('ok');setTimeout(()=>fout(1),RM()?0:750)});
+if(opened)fout(0)}
+const RM=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
+const TNP={entry:'回家的第一眼',desk:'工作的空檔',living:'家的中心',window:'窗邊的光',balcony:'陽台的風',tiny:'小角落'};
+function fout(sc){const o=$('#out');if(!o)return;const[a,b]=FM[F.p][F.s].split(',').map(n=>P[n]),pn=FP.find(x=>x[0]===F.p)[1],s=FS[F.s],w=WHO[a.name],pl=petLine(a);tone=F.t;chosen=a.name;const mine0=load().mine.includes(a.name);
+o.innerHTML=`<div class="fres"><p class="tag">你翻到的是「${TN[F.t][0]}」・${TNP[F.p]}</p><p class="one">${TN[F.t][1]}</p><div class="two ftwo"><img class="ph fimg" src="${a.img}" alt="${a.name}"><div><p class="cap">${pn}・${s[0]}</p><h2 class="name">${a.name}</h2><p>${w[1]}</p><div class="two-b fb"><button class="cta" id="fc">看怎麼照顧</button><button class="ghost" id="fk">${mine0?'✓ 已收藏':'收藏'}</button></div><dl><dt>為什麼是它</dt><dd>${s[2]}</dd><dt>光線</dt><dd>${esc(a.lightNote)}</dd>${w[2]?`<dt>小風水</dt><dd>${w[2]}</dd>`:''}<dt>貓狗</dt><dd class="${pl[0]}">${pl[1]}。</dd></dl></div></div><h3>也可以看看</h3><button class="pair" id="fb">${IM(b.img)}<span><b>${b.name}</b>${WHO[b.name][1]}</span></button><button class="link" id="fr">換個角落，再翻一次</button></div>`;
+$('#fc').onclick=()=>card(a);$('#fb').onclick=()=>card(b);$('#fk').onclick=()=>{collect(a);$('#fk').textContent='✓ 已收藏'};$('#fr').onclick=()=>{flip();scrollTo(0,0)};if(sc)(o.querySelector('#fc')&&matchMedia('(max-width:899px)').matches?o.querySelector('h2'):o).scrollIntoView({behavior:RM()?'auto':'smooth',block:'start'})}
+const SK=[['葉子黃了',['先摸土。手指插進去，深一點的地方還濕濕的，多半是水太多。','看盆底。盤子裡有積水就倒掉，水太多會傷到根。','看是哪幾片。只有最下面的老葉慢慢黃，常常是正常汰換。'],'土還濕就先停水，放到通風、亮一點的地方。土乾透了才澆，澆到盆底流出水。'],['垂頭、沒精神',['先摸土，別急著澆。太乾會垂，太濕傷到根也會垂。','掂掂盆子。很輕是乾了，很重是水還很多。','想一想，最近有沒有換位置、突然變曬。'],'盆子輕、土乾，就澆透；乾到土和盆子分開了，要分幾次慢慢澆。盆子重、土濕，就停水讓它透氣。'],['花苞一直掉',['先翻花苞和嫩葉，有沒有很小的蟲。','摸土。太乾、太濕、排水不好，花苞都可能掉。','想一想最近的天氣，有沒有突然變冷，或又熱又乾。光不夠也會。'],'一次只改一件事，再看幾天，比較知道是哪個原因。有花苞的時候，水別忽多忽少，也別急著多施肥。'],['有細細的絲',['翻葉背，有沒有很小、會動的點。','看葉面，有沒有一點一點的淡色小斑。'],'這可能是葉蟎。先跟其他植物分開，用水把葉片正反面沖乾淨，每週一次，連續幾週。'],['白白的、黏黏的',['看葉背和葉子連著莖的地方，有沒有像棉花的小團。','摸葉面是不是黏黏的，莖上有沒有一顆一顆的小硬殼。'],'可能是粉介殼蟲或介殼蟲。先隔離，少量的用棉花棒沾酒精擦掉，硬殼輕輕刮掉。幾天後再檢查，通常要處理好幾次。'],['土上有小黑蚊',['看盆底有沒有積水。','摸土，是不是一直都濕濕的。'],'多半跟土太濕有關。把盤子的水倒掉，讓土乾一點再澆。']];
+function sick(p){const n=p&&p.name;const tb=curTab?undefined:'nP';show(`<div class="pad wide">${backBtn('返回','top')}<h1 class="h1">植物怎麼了</h1><div class="say soil">${OT("md","soil","正在摸土的慢慢")}<p>先別急著澆水。點一個最像的狀況，照著看。</p></div>${n?`<p class="note"><b>${n}</b>的葉子黃了：${esc(p.yellowLeaf)}</p>`:''}<div class="sk">${SK.map((x,i)=>`<details ${i===0?'open':''} data-i="${i}"><summary>${x[0]}</summary><ol>${x[1].map(y=>`<li>${y}</li>`).join('')}</ol><p class="do"><b>可以這樣做</b>${x[2]}</p></details>`).join('')}</div><h3>還是看不出來？</h3><p>把它的樣子寫成一張小卡，存下來拿去問懂植物的朋友或花市老闆。</p><button class="cta" id="ck">寫一張植物小卡</button><p class="cap src">整理自 <a href="https://hgic.clemson.edu/factsheet/common-houseplant-insects-related-pests/">克萊姆森大學</a>、<a href="https://extension.umd.edu/resource/overwatered-indoor-plants">馬里蘭大學</a>的園藝推廣資料。每盆狀況不同，當成檢查的順序就好。</p></div>`,tb);
+ $('#ck').onclick=()=>{const d=app.querySelector('.sk details[open]:last-of-type'),op=[...app.querySelectorAll('.sk details[open]')].map(x=>SK[+x.dataset.i][0]);postcard(n||'','植物好像生病了',(n?n+'：':'')+(op.length?op.join('、')+'。':''))};bindBack(()=>plants())}
+
+const TN={morning:['晨光停留','像早上先替家點一盞小燈。放在每天會被光照到、也會被你看見的位置。'],breath:['鬆一口氣','不用太熱鬧，讓視線停下來，從工作和訊息裡退回生活。'],tiny:['小宇宙','多一點可愛細節，讓植物、小物和光線，變成想靠近的小世界。'],guard:['守護感','做成安定的邊界，替家接住外面的風、光和壓力。']};let tone='';
+function ask(i){i=Math.max(0,Math.min(2,+i||0));const q=Q[i];show(`<div class="pad q"><div class="qtop"><button class="link" id="bk">← ${i?'上一題':history.state?.p?'返回':'回首頁'}</button><span>第 ${i+1} 題／共 3 題</span>${i?'<button class="link qx" id="qx">離開</button>':'<span class="qx"></span>'}</div><div class="bar" aria-hidden="true">${Q.map((_,j)=>`<i class="${j<=i?'on':''}"></i>`).join('')}</div><h2>${q.t}</h2><div class="say">${OT("sm",["hi","pot","soil"][i])}<p>${q.s}</p></div>${q.o.map(o=>`<button class="opt" data-v="${o[0]}" aria-pressed="${ans[q.k]===o[0]}"><b>${o[1]}</b>${o[2]?`<span>${o[2]}</span>`:''}</button>`).join('')}</div>`,'');
+ on('.opt',e=>{ans[q.k]=e.dataset.v;keepS();i<2?ask(i+1):result()});$('#bk').onclick=()=>goBack(()=>i?ask(i-1):home());if($('#qx'))$('#qx').onclick=()=>home()}
+function result(pick){if(!ans.care)return home();const r=match(ans);if(!r.length)return none();const p=pick&&P[pick]?P[pick]:r[0],alts=r.filter(x=>x!==p).slice(0,2);chosen=p.name;
+ keepS();show(`<div class="rtop"><img class="photo rp" src="${p.img}" alt="${p.name}"><div class="pad"><p class="tag">${pick&&p!==r[0]?'也適合你家':'最適合你家的這一盆'}</p><h1 class="name">${p.name}</h1><p class="one">${esc(p.oneLine)}</p><ul class="why">${why(p,ans).map(w=>`<li class="${w[0]}">${w[1]}</li>`).join('')}</ul><div class="sticky"><button class="cta" id="care">看怎麼照顧 →</button></div><div class="say">${OT("sm","pot")}<p>我覺得這盆很適合你家。<br>答案是：${[ans.place,ans.pet,ans.care].map(k=>AL[k]).join('・')}</p></div>${alts.length?`<h3>還想比較一下</h3><div class="alt">${alts.map(a=>`<button data-n="${a.name}"><img src="${a.img}" alt=""><span>${a.name}</span></button>`).join('')}</div>`:''}${GI[p.name]?'<button class="ghost" id="try">放到陽台試試看</button>':''}<button class="ghost" id="cd">寫一張植物小卡</button><button class="link" id="re" style="margin-top:14px">重新回答</button></div></div>`,'nC');
+ $('#cd').onclick=()=>postcard();if($('#try'))$('#try').onclick=()=>tryOn(p.name);on('.alt button',e=>result(e.dataset.n));$('#care').onclick=()=>card(p);$('#re').onclick=()=>{ans={};keepS();ask(0)}}
+function none(){const safe=DATA.filter(p=>fitPlace(p,'dim')&&petOK(p,ans.pet)&&p.name!=='風信子');const only=ans.care==='forget'&&safe.length&&safe.every(p=>p.hydro)?safe[0]:null;show(only?`<div class="pad"><h1 class="h1">這個角落，先不硬推</h1><p>耐得住暗、又對貓狗無毒的是${only.name}。它要養在水裡，每週換一次水。你說常常會忘記，所以不把它當成第一盆。</p><div class="note">兩條路：改放到窗邊，就有土裡養、不用每週換水的選擇；或是你願意每週換水，再看${only.name}。</div><button class="cta" id="w">改放窗邊看看</button><button class="ghost" id="see">還是看看${only.name}</button><button class="link" id="re">重新回答</button></div>`:`<div class="pad"><h1 class="h1">這個角落，先別急著放植物</h1><p>這裡耐得住暗、又確定對貓狗無毒的植物，目前沒有。</p><div class="note">換到窗邊亮一點的位置，就有對貓狗無毒的選擇。</div><button class="cta" id="w">改放窗邊看看</button><button class="link" id="re">重新回答</button></div>`,'nC');$('#w').onclick=()=>{ans.place='win';keepS();result()};if($('#see'))$('#see').onclick=()=>card(only);$('#re').onclick=()=>{ans={};keepS();ask(0)}}
+const WK=p=>p.hydro?[['第一天','換上清水，放到選好的位置。'],['第三天','看看水混不混，根是不是白白硬硬的。'],['第七天','換水，順手把瓶子刷乾淨。']]:[['第一天','放到選好的位置，先別急著換盆。'],['第三天','摸土、掂掂盆子，記住現在的重量。'],['第七天','看看葉子，再摸一次土，乾了才澆。']];
+const BKL=()=>{const s=history.state||{};if(typeof s.p!=='string')return '回到找植物';const r=s.p,a=r.split(/[/?]/)[0],k=r.split('/')[1];return a==='room'?'回到'+((PL.find(x=>x.k===k)||{}).n||'位置'):({'':'回到首頁',find:'回到找植物',result:'回到推薦結果',flip:'回到翻牌',water:'回到水耕',sick:'回到植物怎麼了',mine:'回到我的',plant:'回到上一盆',balcony:'回到陽台',card:'回到小卡',quiz:'回到問答'})[a]||'返回'};
+function card(p){if(!p)return plants();const pl=petLine(p),t=petTag(p),w=WHO[p.name],g=GR.find(x=>x[3].includes(p.name)),bl=BKL();show(`<div class="ctop"><img class="photo cp" src="${p.img}" alt="${p.name}"><div class="pad">${backBtn(bl,'top')}<p class="tag">照顧卡・${g[1]}</p><h1 class="name">${p.name}</h1><p class="cap"><i>${p.latin}</i></p><p class="one">${esc(p.oneLine)}</p><ul class="facts"><li>☀ ${p.light}</li><li>${p.hydro?'💧 養在水裡':'💧 '+({易:'好照顧',中:'要多看一眼',難:'比較挑'})[p.difficulty]}</li><li class="pt ${t[0]}">${t[1]}</li></ul><div class="sticky two-b"><button class="cta" id="sv">存成照顧卡</button><button class="ghost" id="kp"></button></div></div></div><div class="pad">
+<h3>帶回家第一週</h3><div class="week">${WK(p).map(x=>`<b>${x[0]}</b><span>${x[1]}</span>`).join('')}</div>
+<div class="say soil">${OT("md","soil","正在摸土的慢慢")}<p>${p.hydro?"先看看根，再看看水。":"先摸摸土，乾了再澆。"}</p></div>${p.hydro?`<div class="note">${p.hydro.join("<br>")}</div>`:""}<h3>平常怎麼顧</h3><dl><dt>${p.hydro?'換水':'澆水'}</dt><dd>${esc(p.water)}</dd><dt>光線</dt><dd>${esc(p.lightNote)}</dd><dt>新手常犯的錯</dt><dd>${esc(p.mistake)}</dd><dt>葉子黃了，先看這裡</dt><dd>${esc(p.yellowLeaf)}</dd><dt>貓狗</dt><dd>${pl[1]}。</dd></dl>
+<h3>它適合誰</h3><dl><dt>適合</dt><dd>${w[0]}</dd><dt>家的意象</dt><dd>${w[1]}</dd></dl>${w[2]?`<div class="note"><b>小風水</b><br>${w[2]}<br><small>植物的好寓意，當成給家的祝福就好。</small></div>`:''}
+${p.pair.length?`<h3>可以和誰放在一起</h3>${p.pair.map(x=>`<button class="pair" data-n="${x.name}"><img src="${P[x.name].img}" alt=""><span><b>${x.name}</b>${esc(x.reason)}</span></button>`).join('')}`:''}<button class="ghost" id="sk">它怪怪的，幫我看看</button>${p.hydro?'<button class="ghost" id="wt">看水耕怎麼開始</button>':''}${backBtn(bl)}</div>`,curTab?undefined:'nP');
+ const d=load(),kp=$('#kp');const lab=()=>kp.textContent=d.mine.includes(p.name)?'✓ 已收藏':'收藏到「我的」';lab();kp.onclick=()=>{collect(p);lab()};$('#sv').onclick=()=>pic(p);$('#sk').onclick=()=>sick(p);if($('#wt'))$('#wt').onclick=()=>hydro();on('.pair',e=>card(P[e.dataset.n]));bindBack(()=>plants())}
+function mine(){const m=load().mine.filter(n=>P[n]);show(`<div class="pad"><h1 class="h1">我的</h1><h3>我的植物</h3>${m.length?`<p class="cap">收藏的照顧卡，都留在這支手機裡。</p>${m.map(n=>`<div class="row"><button class="rowb" data-n="${n}"><img src="${P[n].img}" alt=""><span>${n}</span><em>看照顧卡 →</em></button><button class="rm" data-r="${n}" aria-label="從我的植物移除${n}">移除</button></div>`).join('')}`:'<p class="note">還沒有收藏的植物。找到喜歡的，在照顧卡按「收藏到我的」，就會留在這裡。</p><button class="cta" id="go">幫我找第一盆</button>'}<h3>需要幫忙</h3><button class="mrow" id="ms">🌿 植物怪怪的，幫我看看<span>→</span></button><button class="mrow" id="mc">✉️ 寫一張植物小卡<span>→</span></button><button class="mrow" id="mb">🪴 我的陽台<span>→</span></button></div>`,'nM');on('.rowb',e=>card(P[e.dataset.n]));on('.rm',e=>{const d=load(),n=e.dataset.r,i=d.mine.indexOf(n);d.mine=d.mine.filter(x=>x!==n);save();mine();toast(`已移除${n}`,'復原',()=>{d.mine.splice(i,0,n);save();mine()})});if($('#go'))$('#go').onclick=()=>ask(0);$('#ms').onclick=()=>sick();$('#mc').onclick=()=>postcard();$('#mb').onclick=()=>balcony()}
+const AL={win:'室內窗邊',dim:'室內偏暗',half:'陽台，曬不久',west:'陽台，下午很曬',cat:'有貓',dog:'有狗',both:'有貓有狗',no:'沒有貓狗',often:'幾乎每天看',week:'一週看一兩次',forget:'常忘記澆水'};
+const TP=['幫我看看這個角落','想挑第一盆','植物好像生病了','只是想聊植物'];
+const PHD={'幫我看看這個角落':'例如：客廳電視旁邊空空的，下午有一點光','想挑第一盆':'例如：第一次養，想放書桌，家裡有一隻貓','植物好像生病了':'哪一盆、放在哪裡、多久澆一次，最近哪裡怪怪的','只是想聊植物':'想聊什麼都可以'};
+const NEXT={'想挑第一盆':['幫我找第一盆',()=>ask(0)],'植物好像生病了':['照著檢查：植物怎麼了',()=>sick()],'幫我看看這個角落':['依位置找植物',()=>{clearF();plants()}]};
+function postcard(xt='',pre='',pm=''){let dr={};try{dr=JSON.parse(sessionStorage.getItem('zjp-draft'))||{}}catch(e){}let tp=pre||dr.tp||'';const m0=pm?(dr.m&&dr.m.startsWith(pm)?dr.m:pm):(dr.m||''),n0=dr.n||'';const info=[xt,...['place','pet','care'].map(k=>AL[ans[k]]).filter(Boolean),chosen&&(ans.care||F.t)?'推薦：'+chosen:'',tone&&F.t?'翻到的牌：'+TN[tone][0]:'',binfo()].filter(Boolean).join('・');
+show(`<div class="pad">${backBtn('返回','top')}<h1 class="h1">寫一張植物小卡</h1><div class="say">${OT("sm","card")}<p>把你的植物或角落寫下來，做成一張圖。拿去問懂植物的朋友，或帶去花市問老闆，一看就懂。</p></div><p class="note">這張小卡會存在你的手機，不會寄出，所以不用留聯絡方式。</p><form class="post" novalidate><label for="n">怎麼稱呼你（可不填）</label><input id="n" autocomplete="nickname" maxlength="30" value="${esc(n0)}"><p class="lab" id="tpl">想聊什麼</p><div class="chips" role="radiogroup" aria-labelledby="tpl">${TP.map(t=>`<button type="button" role="radio" aria-checked="${tp===t}">${t}</button>`).join('')}</div><label for="m">說說你的角落，或你的植物</label><textarea id="m" maxlength="600" placeholder="${PHD[tp]||PHD['幫我看看這個角落']}">${esc(m0)}</textarea><p class="err" id="er" role="alert"></p>${info?`<p class="note" style="font-size:16px">會一起寫上：${esc(info)}</p>`:''}<button class="cta" id="mk" ${tp||m0?'':'disabled'}>寫好了，做成小卡</button><p class="cap" id="mh">${tp||m0?'':'先選一個想聊的，或寫一句話。'}</p></form></div>`,curTab?undefined:'nM');
+bindBack(()=>mine());
+const keepD=()=>{try{sessionStorage.setItem('zjp-draft',JSON.stringify({n:$('#n').value,m:$('#m').value,tp}))}catch(e){}};
+const ok=()=>{const g=!!(tp||$('#m').value.trim());$('#mk').disabled=!g;$('#mh').textContent=g?'':'先選一個想聊的，或寫一句話。'};
+on('[role=radio]',e=>{tp=e.textContent;app.querySelectorAll('[role=radio]').forEach(b=>b.setAttribute('aria-checked',b===e));$('#m').placeholder=PHD[tp];$('#er').textContent='';ok();keepD()});
+app.querySelector('form').oninput=()=>{$('#er').textContent='';ok();keepD()};app.querySelector('form').onsubmit=e=>{e.preventDefault();const n=$('#n').value.trim(),m=$('#m').value.trim();if(!m&&!tp){$('#er').textContent='選一個想聊的，或寫幾句話';$('#m').focus();return}
+ noteCard(n,tp,m,info,NEXT[tp])}}
+async function noteCard(n,tp,m,info,nx){const c=document.createElement('canvas');c.width=1080;c.height=2000;const x=c.getContext('2d'),sf='"Noto Serif TC","Songti TC",serif',ss='"PingFang TC","Noto Sans TC",sans-serif';
+ let y=210;const wrap=(t,f,col,lh,mx=9)=>{x.font=f;x.fillStyle=col;let l='',k=0;for(const ch of t){if(ch==='\n'||x.measureText(l+ch).width>820&&!'，。、；！？」'.includes(ch)){x.fillText(l,130,y);y+=lh;l=ch==='\n'?'':ch;if(++k>=mx)return}else l+=ch}x.fillText(l,130,y);y+=lh};
+ const body=()=>{wrap('我的植物小卡',`700 64px ${sf}`,'#203f31',96);if(tp)wrap(tp,`600 42px ${ss}`,'#965f3c',66);y+=8;if(m)wrap(m,`400 40px ${ss}`,'#383c35',62);y+=18;if(info)wrap(info,`400 32px ${ss}`,'#5c6158',48,3)};
+ body();const H=Math.max(980,y+330);c.height=H;x.fillStyle='#f7f9f5';x.fillRect(0,0,1080,H);x.fillStyle='#fff';x.fillRect(60,60,960,H-120);x.strokeStyle='#315b45';x.setLineDash([14,10]);x.lineWidth=4;x.strokeRect(80,80,920,H-160);x.setLineDash([]);y=210;body();
+ const im=new Image();im.src=OTTER.card;await im.decode();const h=280,w=h*im.width/im.height;x.drawImage(im,990-w,H-110-h,w,h);x.font=`600 40px ${sf}`;x.fillStyle='#203f31';if(n)x.fillText(`— ${n}`,130,H-200);x.font=`600 32px ${sf}`;x.fillText('植覺配',130,H-130);
+ imgModal(c.toDataURL('image/png'),'我的植物小卡',nx)}
+async function pic(p){const c=document.createElement('canvas');c.width=1080;c.height=1920;const x=c.getContext('2d'),sf='"Noto Serif TC","Songti TC",serif',ss='"PingFang TC","Noto Sans TC",sans-serif';const im=new Image();im.src=p.img;await im.decode();
+ for(const pass of[0,1]){if(pass){c.height=Math.min(1920,Math.max(1350,window.__cardBottom+110))}x.fillStyle='#f7f9f5';x.fillRect(0,0,1080,c.height);const z=Math.min(im.width,im.height*1080/700),h=z*700/1080;x.drawImage(im,(im.width-z)/2,(im.height-h)/2,z,h,0,0,1080,700);
+ x.fillStyle='#203f31';x.font=`700 88px ${sf}`;x.fillText(p.name,72,830);let y=900;
+ const wrap=(t,f,col,lh,X=72,W=936)=>{x.font=f;x.fillStyle=col;let l='';for(const ch of t){if(x.measureText(l+ch).width>W&&!'，。、；！？」'.includes(ch)){x.fillText(l,X,y);y+=lh;l=ch}else l+=ch}x.fillText(l,X,y);y+=lh};
+ wrap(p.oneLine,`500 38px ${sf}`,'#315b45',54);y+=22;
+ wrap('帶回家第一週',`700 36px ${ss}`,'#965f3c',52);WK(p).forEach(([a,b])=>{x.font=`700 34px ${ss}`;x.fillStyle='#315b45';x.fillText(a,72,y);wrap(b,`400 34px ${ss}`,'#383c35',48,220,788)});y+=18;
+ [[p.hydro?'換水':'澆水',p.water],['光線',p.lightNote],['貓狗',petLine(p)[1]+'。']].forEach(([a,b])=>{wrap(a,`700 36px ${ss}`,'#965f3c',52);wrap(b,`400 34px ${ss}`,'#383c35',50);y+=16});
+ window.__cardBottom=y}x.fillStyle='#203f31';x.font=`600 36px ${sf}`;x.fillText('植覺配',72,c.height-58);
+ imgModal(c.toDataURL('image/png'),p.name+'照顧卡')}
+function imgModal(u,n,nx){const o=$('.modal');if(o)o.remove();const t0=$('.toast');if(t0)t0.remove();const opener=document.activeElement;const m=document.createElement('div');m.className='modal';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.setAttribute('aria-label',n);const touch=matchMedia('(hover:none)').matches;
+ m.innerHTML=`<div class="mbox"><button class="mx cl" aria-label="關閉">×</button><p>${touch?'長按圖片，就能存進相簿':'按「下載」存到電腦'}</p><img src="${u}" alt="${n}"><div class="mact"><a download="${n}.png" href="${u}">下載</a>${nx?`<button class="nx">${nx[0]}</button>`:''}</div></div>`;document.body.append(m);document.body.classList.add('lock');app.inert=true;$('nav').inert=true;closeModal.opener=opener;
+ m.addEventListener('keydown',e=>{if(e.key!=='Tab')return;const f=[...m.querySelectorAll('button,a')],a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}});
+ if(!(history.state&&history.state.modal))history.pushState({...(history.state||{}),modal:1},'');const close=()=>{if(history.state&&history.state.modal)history.back();else closeModal()};
+ m.querySelector('.mx').onclick=close;if(nx)m.querySelector('.nx').onclick=()=>{closeModal();nx[1]()};m.onclick=e=>{if(e.target===m)close()};m.querySelector('.mx').focus()}
+function closeModal(){const m=$('.modal');if(m)m.remove();document.body.classList.remove('lock');app.inert=false;$('nav').inert=false;const o=closeModal.opener;closeModal.opener=null;if(o&&document.contains(o))o.focus()}
+addEventListener('keydown',e=>{if(e.key==='Escape'&&$('.modal')){if(history.state&&history.state.modal)history.back();else closeModal()}});
+/* 佈置陽台：先佈置 → 再照顧 → 最後明信片。固定擺放點，不會失敗。 */
+const GP=[
+ ['九重葛',0,'full',[],3,'越曬越開花，土乾了再澆。'],
+ ['斑葉海桐',5,'half',['full'],2,'有點太陽又不會太曬，葉色最乾淨。'],
+ ['吊蘭',11,'half',['shade'],2,'掛起來最好看，別讓太陽直曬。',1],
+ ['白鶴芋',8,'shade',['half'],2,'柔和的光就會開白花，怕直曬。'],
+ ['藍雪花',2,'full',['half'],2,'喜歡陽光，夏天比較容易口渴。'],
+ ['圓葉竹柏',7,'half',['shade'],2,'喜歡明亮的光，怕下午直曬。'],
+ ['仙丹花',3,'full',['half'],2,'陽光夠，就會開出一球一球的花。'],
+ ['馬纓丹',1,'full',[],2,'耐熱，也不怕西曬。'],
+ ['沙漠玫瑰',4,'full',[],5,'最怕悶濕，寧可少澆一點。'],
+ ['白水木',6,'full',[],2,'海邊來的，不怕風也不怕曬。'],
+ ['黃金葛',9,'shade',['half'],2,'耐得住暗，藤蔓會慢慢垂下來。'],
+ ['粗肋草',10,'shade',['half'],3,'耐得住暗，怕太陽直曬，也怕積水。'],
+ ['鹿角蕨',12,'half',['shade'],2,'掛在牆上，喜歡明亮又通風。',1]
+].map(a=>({id:a[0],i:a[1],best:a[2],ok:a[3],need:a[4],tip:a[5],hang:!!a[6]}));
+const GD=[{id:'摺疊椅',img:'chair',deco:1,tip:'留一個坐下來的位置。'},{id:'小茶几',img:'table',deco:1,tip:'放一杯茶，陽台就是生活。'}];
+const GA=[...GP,...GD],GI=Object.fromEntries(GA.map(x=>[x.id,x]));
+const SP=[{x:27,y:77,z:'full'},{x:51,y:77,z:'half'},{x:73,y:77,z:'shade'},{x:12,y:98,z:'full',f:1},{x:38,y:98,z:'full',f:1},{x:62,y:98,z:'half',f:1},{x:85,y:98,z:'shade',f:1},{x:50.8,y:10.5,z:'half',h:1},{x:72.2,y:10.5,z:'shade',h:1}];
+const ZN={full:'欄杆邊，太陽最大',half:'中間，曬一下子',shade:'門邊，比較陰'};
+const LEAF={
+ old:{t:'最下面那片老葉黃了，掉了下來，其他葉子都很好。',a:'先觀察幾天',b:'馬上換盆',y:'老葉偶爾會自己退場。新葉子健康，就先別折騰它。',n:'換盆對植物是件累人的事。只掉一片老葉，先觀察就好。'},
+ bug:{t:'葉子背面有小小的蟲。',a:'先沖掉、擦乾淨',b:'多澆一點水',y:'蟲還少的時候，先沖掉擦乾淨。過幾天記得再翻葉子看看。',n:'澆水趕不走蟲，土還會太濕。先處理葉子吧。'},
+ wet:{t:'有幾片葉子黃了，摸摸土，還是濕的。',a:'先停水，等土乾',b:'再多澆一點',y:'土一直濕，根會不舒服。先停一下，等它乾。',n:'土已經濕濕的，再澆它會更不舒服。'}};
+const BKEY='zjp-balcony-v1';let warned=false,B=null,hist=[],selP=null,selT=null,moving=null,pg=0,bmsg='',quiz=null;
+const fresh=()=>({step:1,day:1,name:'',line:'',at:{},learn:[]});
+const LRN={soil:'摸摸土，乾了才澆透',old:'最下面的老葉黃了，先觀察幾天',bug:'葉背有小蟲，先沖掉、擦乾淨',wet:'土還濕濕的，先停水等它乾',light:'葉子往一邊歪，就搬到亮一點的地方'};
+const blearn=k=>{if(!B.learn)B.learn=[];if(!B.learn.includes(k))B.learn.push(k)};
+const bworry=()=>living().map(([,o])=>o).filter(o=>o.neg>=2).sort((a,b)=>b.neg-a.neg)[0];
+const bpick=()=>{const l=[...new Set(living().map(([,o])=>o.id))].filter(n=>P[n]);return l[0]||''};
+function bload(){if(B)return;try{B=JSON.parse(localStorage.getItem(BKEY))}catch(e){}
+ if(!B||typeof B.at!=='object'||!B.at)B=fresh();if(!Array.isArray(B.learn))B.learn=[];for(const k in B.at)if(!SP[k]||!GI[B.at[k].id])delete B.at[k]}
+function bsave(){try{localStorage.setItem(BKEY,JSON.stringify(B))}catch(e){}}
+function snap(){hist.push(JSON.stringify(B));if(hist.length>40)hist.shift()}
+const gimg=o=>{const it=GI[o.id];return it.deco?GAME[it.img]:GAME[`s${it.i}_${o.neg?4:stage(o)}`]};
+const stage=o=>o.gp>=4?3:o.gp>=2?2:1;
+const fit=(it,s)=>it.deco?(s.h?0:3):(!!it.hang!==!!s.h)?0:it.best===s.z?3:it.ok.includes(s.z)?2:0;
+const need=o=>GI[o.id].deco?'':o.w<=0?'渴':o.ev==='move'?'移':o.ev?'看':'';
+const living=()=>Object.entries(B.at).filter(([,o])=>!GI[o.id].deco);
+function whyNot(it,s){if(!!it.hang!==!!s.h)return it.hang?`${it.id}要掛起來，放到牆上的掛勾吧。`:`${it.id}比較重，放地上才穩。`;
+ return it.best==='full'?`這裡太暗了，${it.id}想去欄杆邊曬太陽。`:s.z==='full'?`這裡下午太曬，${it.id}的葉子會曬傷。往裡面一點吧。`:`這裡對${it.id}來說太暗了，往中間一點吧。`}
+function boardHTML(at,live){return `<div class="bd${live?' live':''}" ${live?'':'aria-hidden="true"'}><img class="bg" src="${GAME.bg}" alt="">${live?SP.map((s,k)=>`<button class="sp${s.h?' h':''}" data-k="${k}" style="left:${s.x}%;top:${s.y}%" aria-label="${s.h?'牆上掛勾，':''}${ZN[s.z]}"></button>`).join(''):''}${Object.entries(at).map(([k,o])=>{const s=SP[k],it=GI[o.id],hazard=live&&tox(it),b=live&&B.step===2&&B.day<7?need(o):'';
+ return `<${live?'button':'span'} class="pl${s.h?' h':''}${it.deco?' deco':''}${s.f?' f':''}" data-k="${k}" style="left:${s.x}%;top:${s.y}%;z-index:${s.h?1:s.f?3:2}" ${live?`aria-label="${o.id}${hazard?'，對貓狗有毒':''}${b?'，需要照顧':''}"`:''}><img src="${gimg(o)}" alt="" draggable="false"><u></u>${b?`<i>${b}</i>`:''}${hazard?'<small class="pet-hazard">貓狗有毒</small>':''}</${live?'button':'span'}>`}).join('')}</div>`}
+function say1(t,k='hi'){return `<div class="say bs" role="status">${OT('sm',k)}<p>${t}</p></div>`}
+function balcony(){bload();if(B.step===3)return bcard();
+ const pages=Math.ceil(GA.length/6),list=GA.slice(pg*6,pg*6+6),n=living().length,o=selP!=null&&B.at[selP],it=o&&GI[o.id];
+ const steps=`<ol class="st">${['佈置','照顧','明信片'].map((t,i)=>`<li class="${B.step===i+1?'on':''}"><button data-s="${i+1}" ${i&&!n?'disabled':''} ${B.step===i+1?'aria-current="step"':''}>${i+1} ${t}</button></li>`).join('')}</ol>`;
+ let h='';
+ if(B.step===1){
+  h=say1(bmsg||(n?'還想放什麼？擺好了，我們就開始照顧。':'點一盆植物，再點陽台上亮起來的位置（也可以直接拖過去）。'),'pot');
+  if(o)h+=`<div class="act two2"><button data-a="move">搬位置</button><button data-a="rm">收起來</button></div>`;
+  else h+=`<div class="tr">${list.map(x=>`<button class="tk${selT===x.id?' on':''}" data-id="${x.id}" aria-pressed="${selT===x.id}"><img src="${x.deco?GAME[x.img]:GAME[`s${x.i}_${x.id==='九重葛'?3:2}`]}" alt="" draggable="false"><span>${x.id}</span>${tox(x)?'<small class="pet-label">貓狗有毒</small>':''}</button>`).join('')}</div>`;
+  h+=`<div class="rw">${o?'<button class="link" data-a="un">選別的植物</button>':`<button class="link" data-a="pg">看其他植物（${pg+1}／${pages}）</button>`}${hist.length?'<button class="link" data-a="undo">回上一步</button>':''}${n?'<button class="link" data-a="reset">清空重來</button>':''}</div><button class="cta" data-a="go" ${n?'':'disabled'}>${n?'擺好了，開始照顧':'先放一盆植物'}</button>`;
+ }else{
+  const todo=living().filter(([,x])=>need(x)).length,end=B.day>=7;
+  if(quiz!=null&&B.at[quiz]&&LEAF[B.at[quiz].ev]){const q=LEAF[B.at[quiz].ev],f=B.day%2;h=say1(bmsg||q.t+'要怎麼辦？','soil')+`<div class="act two2">${(f?['a','b']:['b','a']).map(k=>`<button data-q="${k}">${q[k]}</button>`).join('')}</div>`}
+  else{const wo=bworry();h=say1(end?'七天照顧完了。':bmsg||(wo?(wo.neg>=3?`${wo.id}的葉子越來越黃了，我好擔心……先去摸摸它的土好嗎？`:`${wo.id}好像不太舒服，我有點擔心，先去看看它吧。`):todo?`有 ${todo} 盆在叫你，點點看。`:end?'七天了，大家都長大了一點。':'今天大家都很好。'),o||wo?'soil':'hi');
+   const lrnH=()=>{const lk=(B.learn||[]);const nm=bpick();h+=`<div class="learn"><b>${lk.length?'這 7 天你學會了：':'下次照顧，可以先摸摸土。'}</b><ul>${lk.map(k=>`<li>${LRN[k]}</li>`).join('')}</ul></div><div class="act two2 lrn">${nm?`<button data-a="pcare">看${nm}的照顧卡</button>`:''}<button data-a="real">找一盆真的帶回家</button></div>`};
+   if(moving!=null)h+=`<div class="rw"><button class="link" data-a="nomove">先不搬</button></div>`;
+   else if(o&&!it.deco)h+=`<p class="nm"><b>${o.id}</b>　${['','還小','長大了','長得很好'][stage(o)]}</p><div class="act"><button data-a="water">澆水</button><button data-a="leaf">看看葉子</button><button data-a="move">搬位置</button></div>`;if(end&&moving==null)lrnH()}
+  h+=`<button class="cta" data-a="${end?'card':'day'}">${end?'做成明信片':(warned&&todo)||todo===1?'還是過一天':'過一天'}</button><div class="rw"><span class="cap">第 ${B.day} 天，共 7 天</span>${hist.length?'<button class="link" data-a="undo">回上一步</button>':''}${end?'':'<button class="link" data-a="card">先做明信片</button>'}</div>`;
+ }
+ const completed=B.step===2&&B.day>=7,wasComplete=!!$('.game.completed');
+ const y=scrollY,same=!!$('.game');
+ show(`<div class="pad game gl${completed?' completed':''}"><h1 class="vh">佈置陽台</h1>${steps}<div class="gboard">${boardHTML(B.at,1)}</div><div class="gside">${h}${B.step===2?'<button class="link" data-a="reset" style="font-size:15px">清空重來</button>':''}</div></div>`,'nB');if(completed&&!wasComplete&&same)requestAnimationFrame(()=>$('.gside')?.scrollIntoView({block:'start'}));else if(same)scrollTo(0,y);
+ bind()}
+function light(it){app.querySelectorAll('.sp').forEach(e=>{const k=e.dataset.k,f=fit(it,SP[k]);e.classList.toggle('g3',f===3&&!B.at[k]);e.classList.toggle('g2',f===2&&!B.at[k]);e.classList.toggle('g0',!f&&!B.at[k])});$('.bd').classList.add('pick')}
+function bind(){
+ const act={pg(){pg=(pg+1)%Math.ceil(GA.length/6);selT=null;bmsg='';balcony()},un(){selP=null;moving=null;bmsg='';balcony()},
+  undo(){const s=hist.pop();if(s){B=JSON.parse(s);bsave()}selP=selT=moving=quiz=null;bmsg='回到上一步了。';balcony()},
+  go(){snap();B.step=2;bsave();selP=selT=moving=null;bmsg=B.day===1?'按「過一天」，看看它們怎麼了。':'';balcony()},
+  rm(){snap();const n=B.at[selP].id;delete B.at[selP];bsave();selP=moving=null;bmsg=`${n}收起來了。`;balcony()},
+  move(){moving=selP;bmsg=`${B.at[selP].id}想去哪裡？點亮起來的位置，或直接拖過去。`;balcony()},
+  nomove(){moving=null;bmsg='';balcony()},water,leaf,day,pcare(){const n=bpick();if(n)card(P[n])},real(){ans={};ask(0)},
+  card(){snap();B.step=3;bsave();selP=moving=quiz=null;bmsg='';bcard();scrollTo(0,0)},
+  reset(){if(!Object.keys(B.at).length)return;snap();B=fresh();bsave();selP=selT=moving=quiz=null;bmsg='清空了。想反悔，可以回上一步。';balcony()}};
+ on('[data-a]',e=>act[e.dataset.a]());on('[data-q]',e=>answer(e.dataset.q));
+ on('.st button',e=>{const s=+e.dataset.s;if(s===B.step)return;snap();B.step=s;bsave();selP=selT=moving=quiz=null;bmsg='';balcony()});
+ on('.sp',e=>{const k=+e.dataset.k;if(selT)return put(selT,k);if(moving!=null)return shift(moving,k);if(selP!=null){selP=null;bmsg='';balcony()}});
+ app.querySelectorAll('.tk').forEach(e=>grab(e,()=>GI[e.dataset.id],k=>put(e.dataset.id,k),()=>{selT=selT===e.dataset.id?null:e.dataset.id;selP=moving=null;const x=GI[selT];bmsg=x?`${x.tip}${tox(x)}點亮起來的位置，或直接拖過去。`:'';balcony()}));
+ app.querySelectorAll('.live .pl').forEach(e=>{const k=+e.dataset.k;grab(e,()=>GI[B.at[k].id],t=>shift(k,t),()=>{if(selT){bmsg='這裡有植物了，換個亮起來的位置。';return balcony()}if(moving!=null&&moving!==k){bmsg='這裡有植物了，換個亮起來的位置。';return balcony()}
+  moving=quiz=null;selP=selP===k?null:k;const o=B.at[k],x=GI[o.id],b=need(o);bmsg=selP==null?'':B.step===1||x.deco?x.tip:b==='渴'?'葉子有點沒精神，是不是口渴了？':b==='看'?'葉子好像怪怪的，靠近看看。':b==='移'?'它一直往有光的地方歪，想換個位置。':`${o.id}今天很好。`;balcony()})});
+ const it=selT?GI[selT]:moving!=null?GI[B.at[moving].id]:null;if(it)light(it);if(selP!=null){const e=$(`.pl[data-k="${selP}"]`);if(e)e.classList.add('sel')}}
+const tox=x=>{const p=P[x.id];return p&&(p.petCat==='有毒'||p.petDog==='有毒')?'家裡有貓狗要避開它。':''};
+/* 點一下＝選取；拖超過 8px＝搬動 */
+function grab(el,item,drop,tap){let sx,sy,g=null,pid=null;
+ const near=e=>{const b=$('.bd').getBoundingClientRect();let m=null,d0=.2;SP.forEach((s,k)=>{const cy=s.y+(s.h?15:-13),d=Math.hypot((e.clientX-b.left)/b.width-s.x/100,((e.clientY-b.top)/b.height-cy/100)*.75);if(d<d0){d0=d;m=k}});return m};
+ const end=()=>{if(g)g.remove();g=null;pid=null;el.style.opacity=''};
+ el.addEventListener('pointerdown',e=>{if(e.button>0||pid!=null)return;pid=e.pointerId;sx=e.clientX;sy=e.clientY;try{el.setPointerCapture(pid)}catch(x){}});
+ el.addEventListener('pointermove',e=>{if(e.pointerId!==pid)return;if(!g){if(Math.hypot(e.clientX-sx,e.clientY-sy)<8)return;g=el.querySelector('img').cloneNode();g.className='gh';g.style.width=$('.bd').clientWidth*.27+'px';document.body.append(g);el.style.opacity=.35;light(item())}
+  g.style.left=e.clientX+'px';g.style.top=e.clientY+'px';const k=near(e);app.querySelectorAll('.sp').forEach(s=>s.classList.toggle('hv',+s.dataset.k===k))});
+ el.addEventListener('pointerup',e=>{if(e.pointerId!==pid)return;const was=!!g,k=was?near(e):null;end();if(!was)return;el._d=1;if(k==null){bmsg='沒有放到陽台上，再試一次。';selT=null;return balcony()}drop(k)});
+ el.addEventListener('pointercancel',()=>{end();balcony()});
+ el.onclick=()=>{if(!el._d)tap()}}
+function put(id,k){const it=GI[id],s=SP[k],f=fit(it,s);if(B.at[k]){bmsg='這裡有東西了，換個位置。';return balcony()}
+ if(!f){bmsg=it.deco?'椅子和茶几放地上就好。':whyNot(it,s);return balcony()}
+ snap();B.at[k]=it.deco?{id}:{id,gp:2,w:it.need,ev:'',neg:0};bsave();selT=null;bmsg=it.deco?it.tip:f===3?`這裡剛剛好。${it.tip}`:`${id}放這裡也可以，${ZN[it.best].split('，')[0]}會更舒服。`;if(tox(it))bmsg+=' '+tox(it);balcony()}
+function shift(a,k){if(a===k){moving=null;return balcony()}const o=B.at[a],it=GI[o.id],s=SP[k],f=fit(it,s);selT=null;
+ if(B.at[k]){bmsg='這裡有東西了，換個位置。';return balcony()}if(!f){bmsg=it.deco?'椅子和茶几放地上就好。':whyNot(it,s);return balcony()}
+ snap();delete B.at[a];B.at[k]=o;if(o.ev==='move'&&f===3){o.ev='';o.neg=0;blearn('light')}bsave();moving=null;selP=null;bmsg=f===3?`${o.id}搬好了，這裡剛剛好。`:`${o.id}搬好了。`;balcony()}
+function water(){const o=B.at[selP];moving=null;if(o.w>0){blearn('soil');bsave();bmsg='我摸了摸土，還濕濕的。今天先不用澆。';return balcony()}
+ snap();blearn('soil');o.w=GI[o.id].need;if(!o.ev)o.neg=0;bsave();bmsg=`土乾了，澆透一點。${o.id}喝飽了。`;balcony();pour(selP)}
+function pour(k){const s=SP[k],c=document.createElement('img');c.src=GAME.can;c.className='pour';c.alt='';c.style.left=s.x+'%';c.style.top=(s.h?s.y:s.y-42)+'%';$('.bd').append(c);setTimeout(()=>c.remove(),1200)}
+function leaf(){const o=B.at[selP];moving=null;if(LEAF[o.ev]){quiz=selP;bmsg='';return balcony()}bmsg=o.ev==='move'?'葉子都往同一邊歪，它想要多一點光線。試試搬位置。':o.w<=0?'葉子軟軟的，先摸摸土。':'我翻了翻葉子，正面背面都很乾淨。';balcony()}
+function answer(a){const o=B.at[quiz],q=LEAF[o.ev];if(a==='b'){bmsg=q.n;return balcony()}
+ snap();blearn(o.ev);if(o.ev==='wet')o.w=Math.max(o.w,1);o.ev='';if(o.w>0)o.neg=0;bsave();bmsg=q.y;quiz=null;balcony()}
+function day(){if(B.day>=7)return;const wait=living().filter(([,o])=>need(o));if(wait.length>1&&!warned){warned=true;selP=null;bmsg=`還有 ${wait.length} 盆在等你，要先看看嗎？點有小圓圈的植物。`;return balcony()}warned=false;snap();const l=living();let grew=[];
+ l.forEach(([,o])=>{const a=stage(o);if(need(o))o.neg++;else{o.neg=0;o.gp++}if(stage(o)>a)grew.push(o.id);o.w--});B.day++;
+ const free=l.map(x=>x[1]).filter(o=>!o.ev&&o.w>0),pick=n=>free.length?free[n%free.length]:null;
+ const mv=l.find(([k,o])=>!o.ev&&o.w>0&&fit(GI[o.id],SP[k])===2&&SP.some((s,j)=>!B.at[j]&&fit(GI[o.id],s)===3));
+ if(B.day===4&&mv)mv[1].ev='move';else{const e={2:['old',0],4:['bug',1],6:['wet',2]}[B.day],o=e&&pick(e[1]);if(o)o.ev=e[0]}
+ bsave();selP=moving=quiz=null;const todo=l.filter(([,o])=>need(o));
+ const wo=bworry();bmsg=wo?(wo.neg>=3?`${wo.id}的葉子越來越黃了，我好擔心……先去摸摸它的土好嗎？`:`${wo.id}好像不太舒服，我有點擔心，先去看看它吧。`):todo.length?`${todo.slice(0,2).map(([,o])=>o.id).join('、')}${todo.length>2?`等 ${todo.length} 盆`:''}在叫你，點點看。`:grew.length?`${grew[0]}又長大了一點。`:B.day>=7?'七天了，大家都長大了一點。':'今天大家都很好，什麼都不用做也可以。';balcony()}
+/* 明信片 */
+let ctok=0;
+function bcard(){const c={name:B.name,line:B.line};show(`<div class="pad game"><ol class="st">${['佈置','照顧','明信片'].map((t,i)=>`<li class="${i===2?'on':''}"><button data-s="${i+1}">${i+1} ${t}</button></li>`).join('')}</ol><h1 class="h1">幫你的陽台取個名字</h1><label class="lab" for="bn">陽台的名字</label><input class="tx" id="bn" maxlength="10" placeholder="我的陽台" value="${esc(B.name)}"><label class="lab" for="bl">想說的一句話</label><input class="tx" id="bl" maxlength="28" placeholder="今天也慢慢長大" value="${esc(B.line)}"><img class="pc" width="1080" height="1440" alt="你的陽台明信片"><button class="cta" id="sh">存下明信片</button><button class="ghost" id="tk">跟慢慢聊聊我的陽台</button><button class="link" id="bk">回陽台</button></div>`,'nB');
+ const preview=$('.pc'),save=$('#sh');let t;
+ const draw=async()=>{const me=++ctok,cv=await cardCanvas();if(me!==ctok||!preview.isConnected)return;preview.src=cv.toDataURL('image/jpeg',.92);return cv};draw();
+ $('#bn').oninput=$('#bl').oninput=()=>{B.name=$('#bn').value.trim();B.line=$('#bl').value.trim();bsave();clearTimeout(t);t=setTimeout(draw,250)};
+ const back=s=>{B.step=s;bsave();bmsg='';balcony()};on('.st button',e=>+e.dataset.s<3&&back(+e.dataset.s));$('#bk').onclick=()=>back(2);$('#tk').onclick=()=>postcard();
+ save.onclick=async()=>{clearTimeout(t);const cv=await draw();if(!cv||!save.isConnected)return;
+  imgModal(cv.toDataURL('image/png'),'我的陽台明信片');const modal=$('.modal');
+  if(navigator.canShare)cv.toBlob(b=>{if(!b||!modal.isConnected)return;const f=new File([b],'balcony.png',{type:'image/png'});
+   if(navigator.canShare({files:[f]})){const share=document.createElement('button');share.textContent='分享';share.onclick=()=>navigator.share({files:[f]}).catch(()=>{});modal.querySelector('a').before(share)}},'image/png')}}
+async function cardCanvas(){const W=1080,H=1440,cv=document.createElement('canvas');cv.width=W;cv.height=H;const x=cv.getContext('2d'),sf='"Noto Serif TC","Songti TC",serif',ld=async s=>{const i=new Image();i.src=s;await i.decode();return i};
+ x.fillStyle='#f7f9f5';x.fillRect(0,0,W,H);const BW=1000,BH=750,X=40,Y=40;x.save();x.beginPath();x.rect(X,Y,BW,BH);x.clip();x.drawImage(await ld(GAME.bg),X,Y,BW,BH);
+ for(const [k,o] of Object.entries(B.at).sort((a,b)=>(SP[a[0]].h?0:SP[a[0]].y)-(SP[b[0]].h?0:SP[b[0]].y))){const s=SP[k],im=await ld(gimg(o)),w=BW*(s.h?.17:s.f?.29:.255),h=w*im.height/im.width;x.drawImage(im,X+BW*s.x/100-w/2,Y+BH*s.y/100-(s.h?0:h),w,h)}x.restore();
+ const mm=await ld(OTTER.hi),mh=400,mw=mh*mm.width/mm.height;x.drawImage(mm,W-mw-50,H-mh-60,mw,mh);
+ const fitw=(t,z,m,wt)=>{do{x.font=`${wt} ${z}px ${sf}`;z-=2}while(x.measureText(t).width>m&&z>24)};
+ x.fillStyle='#203f31';const n=B.name||'我的陽台';fitw(n,92,960,700);x.fillText(n,60,920);
+ x.font=`500 44px ${sf}`;x.fillStyle='#315b45';let l='',y=1010;for(const ch of(B.line||'今天也慢慢長大')){if(x.measureText(l+ch).width>560&&!'，。、！？'.includes(ch)){x.fillText(l,60,y);y+=66;l=ch}else l+=ch}x.fillText(l,60,y);
+ {const ns=[...new Set(living().map(([,o])=>o.id))],d=Math.max(1,Math.min(7,B.day));x.font=`500 32px ${sf}`;x.fillStyle='#6b6f60';let t=`照顧了 ${d} 天${ns.length?'・'+ns.join('、'):''}`,l2='';y+=78;for(const ch of t){if(x.measureText(l2+ch).width>580&&!'，。、'.includes(ch)){x.fillText(l2,60,y);y+=48;l2=ch;if(y>H-300)break}else l2+=ch}x.fillText(l2,60,y)}
+ if(window.QR){const q=await ld(QR);x.drawImage(q,60,H-250,150,150);x.font=`600 34px ${sf}`;x.fillStyle='#203f31';x.fillText('植覺配',232,H-160)}else{x.font=`600 38px ${sf}`;x.fillStyle='#203f31';x.fillText('植覺配',60,H-70)}return cv}
+function tryOn(id){bload();B.step=1;bsave();selP=moving=quiz=null;pg=Math.floor(GA.indexOf(GI[id])/6);selT=id;bmsg=`${GI[id].tip}${tox(GI[id])}點亮起來的位置，或直接拖過去。`;balcony();scrollTo(0,0)}
+const DEMO={0:{id:'九重葛',gp:4},4:{id:'藍雪花',gp:4},5:{id:'小茶几'},6:{id:'白鶴芋',gp:4},7:{id:'吊蘭',gp:4}};
+const binfo=()=>{bload();const n=[...new Set(living().map(([,o])=>o.id))];return n.length?`陽台${B.name?`「${B.name}」`:''}：${n.join('、')}`:''};
+
+/* 網址與返回鍵：每個頁面一個網址，返回鍵回到上一頁並記住捲動位置 */
+let prevNav='';const VIEWS={home:()=>'',story:()=>'story',ask:i=>'quiz/'+(+i||0),result:p=>'result'+(p?'/'+p:''),none:()=>'result',card:p=>p?'plant/'+p.name:'find',mine:()=>'mine',postcard:()=>'card',plants:()=>'find'+fq(),place:k=>'room/'+k,hydro:()=>'water',flip:()=>'flip',sick:p=>'sick'+(p&&p.name?'/'+p.name:''),balcony:()=>'balcony',bcard:()=>'balcony'};
+let cur=null,restoring=false,hi=0;
+for(const [n,f] of Object.entries(VIEWS)){const o=window[n];window[n]=function(...a){const r=f(...a);if(!restoring&&r!==cur){if(cur!==null){if(r.split('?')[0]===cur.split('?')[0]&&r.startsWith('find'))history.replaceState({...(history.state||{}),r},'','#/'+r);else{history.replaceState({...(history.state||{}),modal:0,r:cur,y:scrollY,i:hi},'');hi++;history.pushState({r,i:hi,p:cur},'','#/'+r)}}}cur=r;document.body.classList.toggle('quiz',r.startsWith('quiz'));return o.apply(this,a)}}
+function go(r){const[r0,qs]=(r||'').split('?'),[a,...b]=r0.split('/'),k=decodeURIComponent(b.join('/'));if(a==='find')readFq(qs);
+ ({'':()=>home(),story:()=>story(),quiz:()=>ask(+k),result:()=>result(k),plant:()=>card(P[k]),mine:()=>mine(),card:()=>postcard(),find:()=>plants(),room:()=>place(k),water:()=>hydro(),flip:()=>flip(1),sick:()=>sick(P[k]),balcony:()=>balcony()}[a]||home)()}
+addEventListener('popstate',e=>{if($('.modal')){closeModal();return}const s=e.state||{};hi=s.i||0;restoring=true;cur=null;go(s.r!=null?s.r:decodeURIComponent(location.hash.slice(2)));restoring=false;if(s.y)requestAnimationFrame(()=>requestAnimationFrame(()=>{scrollTo(0,s.y);const r=$('#res');if(r&&r.getBoundingClientRect().top<64&&r.getBoundingClientRect().top>0&&matchMedia('(min-width:900px)').matches)revealResults()}))});
+$('#nC').onclick=()=>home();$('#nF').onclick=()=>flip();$('#nB').onclick=()=>balcony();$('#nP').onclick=()=>{clearF();plants()};$('#nM').onclick=()=>mine();$('#brand').onclick=()=>home();
+badge();loadS();{const r=decodeURIComponent(location.hash.slice(2));restoring=true;go(r);restoring=false;history.replaceState({r:cur,i:0},'',cur?'#/'+cur:location.pathname)}
+
+</script></body></html>
