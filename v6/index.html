@@ -305,6 +305,9 @@ nav{padding:0 max(var(--gut),calc((100% - var(--maxw))/2 + var(--gut)))}nav .bra
 .name-row button{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;color:var(--green)}
 .shelf-block{margin-top:26px}
 .shelf-block h2{font-size:26px;margin-bottom:8px}
+.find-home .mk-pain figure button,.find-home .mk-cor article button{display:flex;flex-direction:column;width:100%;padding:0;background:transparent;text-align:left;color:inherit}
+.find-home .mk{padding-top:12px;padding-bottom:12px}
+.find-home .mk .link{margin-top:4px}
 </style></head><body><main id="app"></main>
 <nav aria-label="主選單"><button id="brand" class="brand" aria-label="植覺配首頁"><img src="img/logo-mark.svg" alt="">植覺配</button><button id="nC">首頁</button><button id="nP">找植物</button><button id="nF">翻牌</button><button id="nB">陽台</button><button id="nM">我的</button></nav>
 <script>
@@ -401,8 +404,9 @@ const seasonsOf=p=>p.seasons||BLOOM[p.name]||['year'];
 const kindOf=p=>p.kind||KIND[p.name]||'leaf';
 const isYear=p=>seasonsOf(p).includes('year');
 let shelf='',shown=12;
-function plantHome(){const now=SEASON_NOW(),feat=['茶花','仙客來','長壽花','聖誕紅'].map(n=>P[n]).filter(Boolean),year=DATA.filter(isYear),bloom=DATA.filter(p=>kindOf(p)==='flower'&&seasonsOf(p).includes(now)),spots=[['entry','玄關'],['desk','書桌'],['living','客廳'],['window','窗邊'],['balcony','陽台']];
-show(`<div class="pad wide find-home"><div class="ttl"><h1 class="h1">找植物</h1><button class="link" id="sick">植物怪怪的？</button></div><p class="one">現在是${SN[now]}。先看這四盆，或往下找四季都有的、這季開的花。</p><section class="shelf-block"><h2>這一季先看這四盆</h2><div class="grid feat4">${feat.map(tile).join('')}</div></section><section class="shelf-block"><div class="ttl"><h2>四季常有</h2><button class="link" id="more-year">看全部 ${year.length} 種</button></div><p class="cap">整年買得到的葉子，和會一直開的花。</p><div class="name-row">${year.slice(0,8).map(p=>`<button data-n="${p.name}">${p.name}</button>`).join('')}</div></section><section class="shelf-block"><div class="ttl"><h2>這季的花</h2><button class="link" id="more-now">看全部 ${bloom.length} 種</button></div><p class="cap">${SN[now]}花市比較常看到的。</p><div class="name-row">${bloom.map(p=>`<button data-n="${p.name}">${p.name}</button>`).join('')}</div></section><section class="shelf-block"><h2>依家裡的位置找</h2><div class="name-row">${spots.map(s=>`<button data-place="${s[0]}">${s[1]}</button>`).join('')}</div></section></div>`,'nP');
+const pcard=(p,cls)=>`<figure><button data-n="${p.name}">${IM(p.img,p.name)}<figcaption><b>${p.name}</b><span>${p.oneLine}</span></figcaption></button></figure>`;
+function plantHome(){const now=SEASON_NOW(),have=ns=>ns.map(n=>P[n]).filter(p=>p&&p.img),feat=have(['風信子','九重葛','仙丹花']),yearShow=have(['龜背芋','虎尾蘭','黃金葛']),year=DATA.filter(isYear),bloom=DATA.filter(p=>kindOf(p)==='flower'&&seasonsOf(p).includes(now)),spots=[['living','客廳','讓家的中心有一個主角'],['window','窗邊','把光留在一個位置'],['balcony','陽台','風和太陽都大的地方'],['entry','玄關','回家第一眼先穩下來'],['desk','書桌','工作很煩時有一點安靜']];
+show(`<div class="find-home"><div class="pad wide"><div class="say">${OT('sm','hi','慢慢')}<p>現在是${SN[now]}。想看花，或想先找一個角落，從這裡進去。</p></div><div class="ttl"><h1 class="h1">找植物</h1><button class="link" id="sick">植物怪怪的？</button></div></div><section class="mk mk-pain"><h2>這一季先看</h2><p class="mk-sub">這三盆現在看得到。點一張，就進照顧卡。</p><div class="mk-row">${feat.map(pcard).join('')}</div><button class="link" id="more-now">這季的花，看全部 ${bloom.length} 種 →</button></section><section class="mk mk-pain"><h2>四季常有</h2><p class="mk-sub">整年買得到的葉子，和會一直開的花。</p><div class="mk-row">${yearShow.map(pcard).join('')}</div><button class="link" id="more-year">看全部 ${year.length} 種 →</button></section><section class="mk mk-cor"><h2>依家裡的位置找</h2><p class="mk-sub">不是找季節的人，從家裡的角落進來。</p><div class="mk-row">${spots.map(s=>`<article><button data-place="${s[0]}">${IM(PLACE[s[0]],s[1])}<div><b>${s[1]}</b><p>${s[2]}</p></div></button></article>`).join('')}</div></section></div>`,'nP');
 $('#sick').onclick=()=>sick();on('[data-n]',e=>card(P[e.dataset.n]));on('[data-place]',e=>place(e.dataset.place));
 $('#more-year').onclick=()=>{shelf='year';shown=12;plantShelf()};$('#more-now').onclick=()=>{shelf='now';shown=12;plantShelf()}}
 function plantShelf(){const now=SEASON_NOW(),all=shelf==='year'?DATA.filter(isYear):DATA.filter(p=>kindOf(p)==='flower'&&seasonsOf(p).includes(now)),list=all.slice(0,shown),title=shelf==='year'?'四季常有':`這季的花・${SN[now]}`;
