@@ -308,6 +308,14 @@ nav{padding:0 max(var(--gut),calc((100% - var(--maxw))/2 + var(--gut)))}nav .bra
 .find-home .mk-pain figure button,.find-home .mk-cor article button{display:flex;flex-direction:column;width:100%;padding:0;background:transparent;text-align:left;color:inherit}
 .find-home .mk{padding-top:12px;padding-bottom:12px}
 .find-home .mk .link{margin-top:4px}
+.season-rail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:16px}
+.season-rail button{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 6px;color:var(--muted)}
+.season-rail button.on{background:var(--sage);border-color:var(--green);color:var(--green)}
+.season-rail b{display:block;font-family:var(--serif);font-size:18px}
+.season-rail small{display:block;color:var(--clay);font-size:12px;margin-top:2px}
+.live-row{animation:rise .45s ease}
+@keyframes rise{from{opacity:.3;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.live-row{animation:none}}
 </style></head><body><main id="app"></main>
 <nav aria-label="主選單"><button id="brand" class="brand" aria-label="植覺配首頁"><img src="img/logo-mark.svg" alt="">植覺配</button><button id="nC">首頁</button><button id="nP">找植物</button><button id="nF">翻牌</button><button id="nB">陽台</button><button id="nM">我的</button></nav>
 <script>
@@ -373,6 +381,7 @@ show(`<div class="home compact-home">
 <div class="wel">${OT("","hi","")}<p>嗨，我是慢慢。</p></div>
 <h1 class="mk-h1"><span>不是你不會養，</span><span>是一開始沒人幫你選對。</span></h1><p class="sub">看看你家的光、空間和生活節奏，幫你配一盆養得住的植物。</p>
 <button class="cta" id="go">幫我配一盆</button>
+<button class="link" id="season-now">現在是${SN[SEASON_NOW()]}，這一季的花在這裡 →</button>
 <button class="link" id="q0">還沒準備好？先回答 3 題配配看 →</button></div></div>
 <section class="mk mk-pain"><h2>你是不是也這樣？</h2><div class="mk-row">${pains.map(p=>`<figure>${IM(MK[p[0]],p[1])}<figcaption><b>${p[1]}</b><span>${p[2]}</span></figcaption></figure>`).join('')}</div></section>
 <section class="mk mk-tales"><h2>慢慢的故事</h2><p class="mk-sub">三則都是牠自己學會的。先看光，再摸土。</p><div class="mk-row">${TALES.map(s=>`<article><p class="mk-k">${s.k}</p><b>${s.title}</b><p>${s.lead}</p><button class="link" data-tale="${s.id}">聽這一則 →</button></article>`).join('')}</div></section>
@@ -382,7 +391,7 @@ show(`<div class="home compact-home">
 <section class="mk mk-end">${OT("","card","")}<h2>拍一張你家的角落給我們</h2><p>告訴我們那裡的光線和你的生活，我們幫你配出養得住的那一盆。</p><button class="cta" id="go2">幫我看看這個角落</button></section>`,'nC');
 $('.hero').style.backgroundImage=`url(${HERO})`;
 const consult=()=>postcard('','幫我看看這個角落');
-$('#go').onclick=consult;$('#go2').onclick=consult;$('#q0').onclick=()=>ask(0);$('#q1').onclick=()=>ask(0);
+$('#go').onclick=consult;$('#go2').onclick=consult;$('#season-now').onclick=()=>{pickSeason=SEASON_NOW();plants()};$('#q0').onclick=()=>ask(0);$('#q1').onclick=()=>ask(0);
 $('#fl0').onclick=()=>flip();$('#sk0').onclick=()=>sick();
 on('[data-tale]',e=>story(e.dataset.tale));
 on('.mk-tags button',e=>card(P[e.dataset.n]))}
@@ -403,13 +412,16 @@ const KIND={風信子:'flower',九重葛:'flower',藍雪花:'flower',馬纓丹:'
 const seasonsOf=p=>p.seasons||BLOOM[p.name]||['year'];
 const kindOf=p=>p.kind||KIND[p.name]||'leaf';
 const isYear=p=>seasonsOf(p).includes('year');
-let shelf='',shown=12;
-const pcard=(p,cls)=>`<figure><button data-n="${p.name}">${IM(p.img,p.name)}<figcaption><b>${p.name}</b><span>${p.oneLine}</span></figcaption></button></figure>`;
-function plantHome(){const now=SEASON_NOW(),have=ns=>ns.map(n=>P[n]).filter(p=>p&&p.img),feat=have(['風信子','九重葛','仙丹花']),yearShow=have(['龜背芋','虎尾蘭','黃金葛']),year=DATA.filter(isYear),bloom=DATA.filter(p=>kindOf(p)==='flower'&&seasonsOf(p).includes(now)),spots=[['living','客廳','讓家的中心有一個主角'],['window','窗邊','把光留在一個位置'],['balcony','陽台','風和太陽都大的地方'],['entry','玄關','回家第一眼先穩下來'],['desk','書桌','工作很煩時有一點安靜']];
-show(`<div class="find-home"><div class="pad wide"><div class="say">${OT('sm','hi','慢慢')}<p>現在是${SN[now]}。想看花，或想先找一個角落，從這裡進去。</p></div><div class="ttl"><h1 class="h1">找植物</h1><button class="link" id="sick">植物怪怪的？</button></div></div><section class="mk mk-pain"><h2>這一季先看</h2><p class="mk-sub">這三盆現在看得到。點一張，就進照顧卡。</p><div class="mk-row">${feat.map(pcard).join('')}</div><button class="link" id="more-now">這季的花，看全部 ${bloom.length} 種 →</button></section><section class="mk mk-pain"><h2>四季常有</h2><p class="mk-sub">整年買得到的葉子，和會一直開的花。</p><div class="mk-row">${yearShow.map(pcard).join('')}</div><button class="link" id="more-year">看全部 ${year.length} 種 →</button></section><section class="mk mk-cor"><h2>依家裡的位置找</h2><p class="mk-sub">不是找季節的人，從家裡的角落進來。</p><div class="mk-row">${spots.map(s=>`<article><button data-place="${s[0]}">${IM(PLACE[s[0]],s[1])}<div><b>${s[1]}</b><p>${s[2]}</p></div></button></article>`).join('')}</div></section></div>`,'nP');
-$('#sick').onclick=()=>sick();on('[data-n]',e=>card(P[e.dataset.n]));on('[data-place]',e=>place(e.dataset.place));
+let shelf='',shown=12,pickSeason='';
+const SEASON_PICK={winter:['風信子','九重葛','仙丹花'],spring:['風信子','藍雪花','白鶴芋'],summer:['九重葛','馬纓丹','仙丹花'],autumn:['九重葛','沙漠玫瑰','馬纓丹']};
+const SEASON_LINE={winter:'冬天花少，但不是沒有。不用再去別的地方找。',spring:'天氣回暖，花先回來。先看這三盆就好。',summer:'太陽大，這三盆越曬越開。',autumn:'天涼了，還開著的，先看這三盆。'};
+const pcard=p=>`<figure><button data-n="${p.name}">${IM(p.img,p.name)}<figcaption><b>${p.name}</b><span>${p.oneLine}</span></figcaption></button></figure>`;
+function plantHome(season){const now=SEASON_NOW(),cur=season||pickSeason||now;pickSeason=cur;const have=ns=>ns.map(n=>P[n]).filter(p=>p&&p.img),feat=have(SEASON_PICK[cur]||SEASON_PICK.winter),yearShow=have(['龜背芋','虎尾蘭','黃金葛']),year=DATA.filter(isYear),bloom=DATA.filter(p=>((SEASON_PICK[cur]||[]).includes(p.name))||(kindOf(p)==='flower'&&seasonsOf(p).includes(cur))),spots=[['living','客廳','讓家的中心有一個主角'],['window','窗邊','把光留在一個位置'],['balcony','陽台','風和太陽都大的地方'],['entry','玄關','回家第一眼先穩下來'],['desk','書桌','工作很煩時有一點安靜']];
+const rail=['spring','summer','autumn','winter'].map(k=>`<button data-season="${k}" class="${k===cur?'on':''}" aria-pressed="${k===cur}"><b>${SN[k]}</b>${k===now?'<small>現在</small>':''}</button>`).join('');
+show(`<div class="find-home"><div class="pad wide"><div class="say">${OT('sm','hi','慢慢')}<p>找不到地方問的時候，就來這裡。這一季開什麼，我放在最上面。</p></div><div class="ttl"><h1 class="h1">找植物</h1><button class="link" id="sick">植物怪怪的？</button></div><div class="season-rail" role="tablist">${rail}</div></div><section class="mk mk-pain"><h2>${SN[cur]}，先看這三盆</h2><p class="mk-sub">${SEASON_LINE[cur]}</p><div class="mk-row live-row">${feat.map(pcard).join('')}</div><button class="link" id="more-now">${SN[cur]}的花，看全部 ${bloom.length} 種 →</button></section><section class="mk mk-pain"><h2>四季常有</h2><p class="mk-sub">整年都在。不跟當季的花混在一起。</p><div class="mk-row">${yearShow.map(pcard).join('')}</div><button class="link" id="more-year">看全部 ${year.length} 種 →</button></section><section class="mk mk-cor"><h2>依家裡的位置找</h2><p class="mk-sub">知道要放哪裡，就從角落進來。</p><div class="mk-row">${spots.map(s=>`<article><button data-place="${s[0]}">${IM(PLACE[s[0]],s[1])}<div><b>${s[1]}</b><p>${s[2]}</p></div></button></article>`).join('')}</div></section></div>`,'nP');
+$('#sick').onclick=()=>sick();on('[data-n]',e=>card(P[e.dataset.n]));on('[data-place]',e=>place(e.dataset.place));on('[data-season]',e=>plantHome(e.dataset.season));
 $('#more-year').onclick=()=>{shelf='year';shown=12;plantShelf()};$('#more-now').onclick=()=>{shelf='now';shown=12;plantShelf()}}
-function plantShelf(){const now=SEASON_NOW(),all=shelf==='year'?DATA.filter(isYear):DATA.filter(p=>kindOf(p)==='flower'&&seasonsOf(p).includes(now)),list=all.slice(0,shown),title=shelf==='year'?'四季常有':`這季的花・${SN[now]}`;
+function plantShelf(){const now=pickSeason||SEASON_NOW(),all=shelf==='year'?DATA.filter(isYear):DATA.filter(p=>((SEASON_PICK[now]||[]).includes(p.name))||(kindOf(p)==='flower'&&seasonsOf(p).includes(now))),list=all.slice(0,shown),title=shelf==='year'?'四季常有':`${SN[now]}的花`;
 show(`<div class="pad wide">${backBtn('返回','top')}<h1 class="h1">${title}</h1><p class="one">${all.length} 種。一次先看 ${list.length} 種。</p><div class="grid">${list.map(tile).join('')}</div>${list.length<all.length?'<button class="ghost" id="more">再看</button>':''}</div>`,'nP');
 bindBack(()=>{shelf='';shown=12;plantHome()});on('.grid button',e=>card(P[e.dataset.n]));if($('#more'))$('#more').onclick=()=>{shown+=12;plantShelf()}}
 function plants(jump){keepS();if(!fpl&&!pg5&&pf==='all'&&!fpet&&!feasy)return plantHome();const px=fpl&&PL.find(x=>x.k===fpl),inP=px?inPl(px).map(p=>p.name):null,hit=p=>(pf==='all'||fitPlace(p,pf)>0)&&(!fpet||petOK(p,'both'))&&(!feasy||LOW.includes(p.name))&&(!inP||inP.includes(p.name));
